@@ -52,6 +52,8 @@ species <- species_raw %>%
                               "Pelophylax species" ~ "Pelophylax",
                               "Lissotriton species" ~ "Lissotriton",
                               "Pseudorasboras parva" ~ "Pseudorasbora parva",
+                              "Exos lucius" ~ "Esox lucius",
+                              "Tinca Tinca" ~ "Tinca tinca",
                               .default = species))
 
 species_names <- species %>%
@@ -87,7 +89,8 @@ for(s in species_names){
 species <- species %>% 
   left_join(species_codes, by = c("species" = "canonicalName")) %>%
   select(species, species_code, nubKey) %>% 
-  distinct()
+  distinct() %>% 
+  write_csv("./data/interim/xenopus_species_list.csv")
 ```
 
 ```{r prep locations}
