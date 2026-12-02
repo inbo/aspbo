@@ -29,14 +29,14 @@ if(Sys.getenv("amiabot") != "yes"){
 ```
 
 ```{r read sheets}
-catch_data_raw <- read_sheet(ss = "1w8iYS-8l9bdpzAQFqpRw0r8RL7TPQyFDqiZh2-S4Im0",
-                             sheet = "catch data")
+catch_data_raw <- read_sheet(ss = "1YvI2ArtFZbj_GsbmbTxD4Hct0KHVWPI97E5ex-XCHNM",
+                             sheet = "capture data_Belgium")
 
-species_raw <- read_sheet(ss = "1w8iYS-8l9bdpzAQFqpRw0r8RL7TPQyFDqiZh2-S4Im0",
-                          sheet = "LEGEND_species_code")
+species_raw <- read_sheet(ss = "1YvI2ArtFZbj_GsbmbTxD4Hct0KHVWPI97E5ex-XCHNM",
+                          sheet = "LEGEND_Species_code")
 
-locations_raw <- read_sheet(ss = "1w8iYS-8l9bdpzAQFqpRw0r8RL7TPQyFDqiZh2-S4Im0",
-                            sheet = "LEGEND_locationID")
+locations_raw <- read_sheet(ss = "1YvI2ArtFZbj_GsbmbTxD4Hct0KHVWPI97E5ex-XCHNM",
+                            sheet = "Legend_locationID_belgium")
 ```
 
 ```{r explore datasets, eval=FALSE}
