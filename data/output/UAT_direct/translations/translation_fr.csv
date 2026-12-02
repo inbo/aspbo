@@ -904,6 +904,7 @@ min_1_obs_title,L'espèce a été observée en Belgique depuis 1950 (données de
 missingFilters_species_title,Aucune espèce ni région sélectionnée ! => Veuillez sélectionner une espèce et une région
 missing_title,manquant
 modelType_title,Type de modèle
+moreInformation_title,Plus d'informations
 more_title,Plus
 multipleRegions_title,plusieurs régions
 nBins_title,Nombre de groupes
