@@ -119,8 +119,8 @@ locs_prov <- st_intersection(locations, provincies)  %>%
 locations <- locations %>% 
   left_join(locs_gem, by = "locationID") %>% 
   left_join(locs_prov, by = "locationID") %>% 
-  mutate(gemeente = coalesce(gemeente, gemeente_shape),
-         provincie = coalesce(provincie, provincie_shape),
+  mutate(gemeente = coalesce(Township, gemeente_shape),
+         provincie = coalesce(Province, provincie_shape),
          gewest = coalesce(gewest_gem, gewest_prov)) %>% 
   group_by(locationID) %>% 
   add_tally() %>% 
