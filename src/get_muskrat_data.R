@@ -112,6 +112,9 @@ muskrat_data <- muskrat_data %>%
                                is.na(provincie) & gemeente == "Waver" ~ "Waals-Brabant",
                                is.na(provincie) & gemeente == "Edingen" ~ "Henegouwen",
                                is.na(provincie) & gemeente == "Mechelen" ~ "Antwerpen",
+                               is.na(provincie) & gemeente == "Lommel" ~ "Limburg",
+                               is.na(provincie) & gemeente == "Galmaarden" ~ "Vlaams-Brabant",
+                               is.na(provincie) & gemeente == "Londerzeel" ~ "Vlaams-Brabant",
                                TRUE ~ provincie)) %>%
   left_join(provincies %>% 
               as.data.frame() %>% 
