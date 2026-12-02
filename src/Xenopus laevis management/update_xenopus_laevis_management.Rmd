@@ -94,12 +94,20 @@ species <- species %>%
 ```
 
 ```{r prep locations}
+table(locations_raw$Township, useNA = "ifany")
+
 # Convert to sf
 locations <- locations_raw %>%
-#  dms_column_to_decimal(c("lat_Y", "long_X")) %>% 
+  #  dms_column_to_decimal(c("lat_Y", "long_X")) %>% 
   st_as_sf(coords = c("long_X", "lat_Y"),
            crs = 4326,
-           remove = FALSE)
+           remove = FALSE) %>% 
+  mutate(gemeente = case_match(Township,
+                               "Comines Warneton" ~ "Komen-Waasten",
+                               .default = Township),
+         provincie = case_match(Province,
+                                "Hainaut" ~ "Henegouwen",
+                                .default = Province))
 
 # Add gewest
 gemeentes <- st_read("./data/output/UAT_processing/communes.geojson") %>% 
@@ -119,9 +127,12 @@ locs_prov <- st_intersection(locations, provincies)  %>%
 locations <- locations %>% 
   left_join(locs_gem, by = "locationID") %>% 
   left_join(locs_prov, by = "locationID") %>% 
-  mutate(gemeente = coalesce(Township, gemeente_shape),
-         provincie = coalesce(Province, provincie_shape),
+  mutate(gemeente = coalesce(gemeente, gemeente_shape),
+         provincie = coalesce(provincie, provincie_shape),
          gewest = coalesce(gewest_gem, gewest_prov)) %>% 
+  mutate(gewest = ifelse(provincie == "Henegouwen" & is.na(gewest), 
+                         "wallonia", 
+                         gewest)) %>% 
   group_by(locationID) %>% 
   add_tally() %>% 
   ungroup()
@@ -198,17 +209,36 @@ leaflet(locations) %>%
 
 ```{r datacleaning}
 catch_data <- catch_data_raw %>%
-  filter(!is.na(locationID)) %>% 
+  filter(!is.na(locationID),
+         locationID != "nasse test douve") %>% 
   left_join(species, by = "species_code") %>% 
   left_join(locations_final, by = "locationID") %>% 
   mutate(eventID = gsub(pattern = " ", replacement = "_",
                         x = paste(locationID, date_setup, date_retrieval, sep = "_"))) %>% 
-  mutate(Jaar = format(date_setup, "%Y"))
+  mutate(Jaar = format(date_setup, "%Y")) %>% 
+  mutate(lifeStage = case_when(lifeStage %in% c("Larve", 
+                                                "larve") ~ "larvae",
+                               lifeStage %in% c("juv", 
+                                                "juvenile",
+                                                "juveniel",
+                                                "juvenil",
+                                                "Juvenile") ~ "juvenile",
+                               is.na(lifeStage) ~ "unknown",
+                               lifeStage %in% c("1 adult 4 juvenile", 
+                                                "55",
+                                                "8 juveniles 1 adult",
+                                                "adult/juvenile") ~ "unknown", #BUGS
+                               TRUE ~ lifeStage)) %>% 
+  mutate(sex = case_match(sex,
+                          c("f", "F") ~ "F",
+                          c("m", "M") ~ "M",
+                          "NA" ~ NA_character_,
+                          .default = sex))
 
 events <- catch_data %>% 
   group_by(locationID, date_setup, date_retrieval) %>% 
   summarise(period = as.integer(last(date_retrieval) - first(date_setup)),
-            n_fykes = n_distinct(fyke_nr),
+            n_fykes = n_distinct(trap_nr, pond_OR_stream, down_OR_upstream),
             effort = n_fykes * period) %>% 
   ungroup() %>% 
   mutate(eventID = gsub(pattern = " ", replacement = "_",
@@ -216,6 +246,8 @@ events <- catch_data %>%
   distinct(eventID, period, n_fykes, effort) 
 
 table(catch_data$lifeStage, useNA = "ifany")
+table(catch_data$sex, useNA = "ifany")
+
 
 # For default asp graphs with ID, year, individualCount, lifestage, eventID, locationID, gemeente, provincie, n_fuiken & gewest
 # indivudual count is summed per event and the max of n_fuiken is used.
@@ -225,10 +257,6 @@ catch_data_results <- catch_data %>%
   summarise(individualCount = sum(individualCount, na.rm = TRUE),
             no_fuiken = max(effort, na.rm = TRUE)) %>% 
   filter(species == "Xenopus laevis") %>% 
-  mutate(lifeStage = case_when(lifeStage %in% c("Larve", "larve") ~ "larvae",
-                               lifeStage %in% c("juv", "juvenile") ~ "juvenile",
-                               is.na(lifeStage) ~ "unknown",
-                               TRUE ~ lifeStage)) %>% 
   rename(year = Jaar,
          n_fuiken = no_fuiken)
 
@@ -243,7 +271,11 @@ catch_data_ecology <- catch_data_ecology_int %>%
   uncount(weights = individualCount) %>%
   group_by(across(-srt)) %>%  # group by all columns except srt
   mutate(srt = paste(srt, row_number(), sep = "-")) %>%
-  ungroup()
+  ungroup() %>% 
+  select(srt,locationID,date_setup,date_retrieval,fyke_nr = trap_nr,
+         species_code,lifeStage,biomass_g,svl_cm,sex,state,albino,species,
+         nubKey,surface,lat_Y,long_X,gemeente,provincie,gewest,geometry,
+         eventID,Jaar)
 
 test_that("There are more individuals in the final data than at the source", {
   expect_equal(sum(catch_data_ecology_int$individualCount, na.rm = TRUE), nrow(catch_data_ecology))
@@ -254,7 +286,26 @@ test_that("There are new values in lifeStage => check/fix these",{
                                             "eggs",
                                             "juvenile",
                                             "larvae",
-                                            "subadult"))
+                                            "subadult",
+                                            "unknown"))
+})
+
+test_that("There are new values in sex => check/fix these",{
+  expect_in(catch_data_ecology$sex, c("F",
+                                      "M",
+                                      NA))
+})
+
+table(catch_data$provincie, useNA = "ifany")
+
+# Some catch data seems to be missing location info 
+missing_province <- catch_data %>% 
+  filter(is.na(provincie) | is.na(gemeente) | is.na(gewest)) %>% 
+  distinct(locationID)
+
+test_that("There are locations missing administrative data => check/fix these",{
+  expect_equal(nrow(missing_province), 0,
+               info = unique(missing_province$locationID))
 })
 ```
 
