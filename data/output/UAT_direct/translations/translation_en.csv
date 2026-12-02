@@ -1044,6 +1044,7 @@ stowaway_ship_title,Hitchhikers on ships / boats (excluding ballast water and hu
 stowaway_title,TRANSPORT - stowaway
 stowaway_unknown_title,Stowaway (not specified)
 stowaway_vehicles_title,"Vehicles (car, train, ...)"
+subcategories_title,Subcategories
 succesvol_title,successful
 sum_title,number
 summarizeBy_title,summarize by
