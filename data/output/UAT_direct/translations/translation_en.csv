@@ -786,7 +786,6 @@ examples_title,examples
 extinct_title,extinct
 failing_title,failing
 family_title,family
-faq_title,FAQ
 female_title,female
 first_observed_title,year of first observation
 flanders_title,Flanders
@@ -961,7 +960,6 @@ onbekend_title,unknown
 only_obs_title,"The portal contains data on observations, indicators, and (for Union list species) reporting."
 order_title,order
 origin_title,Origin
-other_db_title,Other dashboards
 parameters_title,Parameters
 pathway_level1_title,Introduction pathway category
 pathway_level2_title,Introduction pathway subcategory
