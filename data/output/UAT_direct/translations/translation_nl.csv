@@ -782,6 +782,8 @@ examples_title,voorbeelden
 extinct_title,uitgestorven
 failing_title,falend
 family_title,familie
+faq_description,"Vind antwoorden over de functionaliteiten van het portaal, data downloads, exports en het TrIAS-project."
+faq_title,FAQ
 female_title,vrouwelijk
 first_observed_title,jaar van eerste waarneming
 flanders_title,Vlaanderen
@@ -971,6 +973,8 @@ onbekend_title,onbekend
 only_obs_title,"Het portaal bevat gegevens over waarnemingen, indicatoren en (voor Unielijstsoorten) rapportage."
 order_title,orde
 origin_title,Oorsprong
+other_db_description,Ontdek gerelateerde dashboards over invasieve uitheemse soorten in België.
+other_db_title,Andere dashboards
 parameters_title,Parameters
 pathway_level1_title,Categorie van introductieroute
 pathway_level2_title,Subcategorie van introductieroute
