@@ -147,7 +147,8 @@ missing_provinces_gem <- missing_provinces %>%
   distinct(gemeente)
 
 if(nrow(missing_provinces_gem) > 0){
-  write_csv(missing_provinces_gem |> arrange(year), "./data/interim/muskrat_missing_provinces_gem.csv")
+  write_csv(missing_provinces_gem |> 
+              arrange(year, gbifID), "./data/interim/muskrat_missing_provinces_gem.csv")
 }else{
   message("No missing provinces with gemeente")
   file.remove("./data/interim/muskrat_missing_provinces_gem.csv")
@@ -213,7 +214,8 @@ missing_provinces_final <- muskrat_data %>%
   filter(is.na(provincie))
 
 if(nrow(missing_provinces_final) > 0){
-  write_csv(missing_provinces_final |> arrange(year), "./data/interim/muskrat_missing_provinces_final.csv")
+  write_csv(missing_provinces_final |> 
+              arrange(year, gbifID), "./data/interim/muskrat_missing_provinces_final.csv")
 }else{
   message("No missing provinces with geometry")
   file.remove("./data/interim/muskrat_missing_provinces_final.csv")
