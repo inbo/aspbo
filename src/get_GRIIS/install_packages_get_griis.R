@@ -2,7 +2,7 @@
 installed <- rownames(installed.packages())
 # specify packages we need
 required <- c("tidyverse", "rgbif", "tidylog", "janitor", "here", "remotes", 
-              "progress", "testthat", "rcol"
+              "progress", "testthat"
 )
 # install packages if needed
 if (!all(required %in% installed)) {

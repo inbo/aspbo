@@ -27,7 +27,6 @@ library(tidylog) # To provide feedback on dplyr functions
 library(janitor) # To clean column names
 library(here) # To find files
 library(rgbif) # To get taxa from publisehd unified checklist
-library(rcol) # To get new functionality from gbif
 library(trias) # To get indicator functionalities
 ```
 
