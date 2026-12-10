@@ -12,6 +12,3 @@ if (!all(required %in% installed)) {
 
 # install trias
 remotes::install_github("trias-project/trias")
-remotes::install_github("inbo/INBOtheme@v0.5.9", force = TRUE)
-remotes::install_github("inbo/alien-species-portal@uat", 
-                         subdir = "alienSpecies", force = TRUE)
