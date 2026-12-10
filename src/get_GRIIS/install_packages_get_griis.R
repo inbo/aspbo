@@ -1,7 +1,8 @@
 # get packages installed on machine
 installed <- rownames(installed.packages())
 # specify packages we need
-required <- c("tidyverse", "rgbif", "tidylog", "janitor", "here", "remotes", "progress", "testthat"
+required <- c("tidyverse", "rgbif", "tidylog", "janitor", "here", "remotes", 
+              "progress", "testthat", "rcol"
 )
 # install packages if needed
 if (!all(required %in% installed)) {
