@@ -618,9 +618,9 @@ for(c in colnames(griis_checklist_template)){
 
 
 ```{r example_split_pathway, echo = FALSE}
-merged_info %>%
-  distinct(pathway_lvl1, pathway_lvl2) %>%
-  arrange(pathway_lvl1)
+merged_info_mpd %>%
+  distinct(pathway_level1, pathway_level2) %>%
+  arrange(pathway_level1)
 ```
 # Save data
 
