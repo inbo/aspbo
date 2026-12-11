@@ -13,3 +13,4 @@ if (!all(required %in% installed)) {
 
 # install trias
 remotes::install_github("trias-project/trias")
+remotes::install_github("inbo/fistools")
