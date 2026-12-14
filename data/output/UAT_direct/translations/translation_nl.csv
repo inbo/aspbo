@@ -824,6 +824,10 @@ is_union_title,"De soort is opgenomen in <a href=""https://eur-lex.europa.eu/leg
 juvenile_title,juveniel
 key_title,NA
 kingdom_title,rijk
+kpi_established_title,Gevestigd
+kpi_top_origin_title,Belangrijkste herkomst
+kpi_top_pathway_title,Belangrijkste introductieweg
+kpi_total_taxa_title,Taxa
 last_observed_title,jaar van laatste waarneming
 left_title,links
 legend_title,Legende

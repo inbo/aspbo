@@ -828,6 +828,10 @@ is_union_title,"The species is included in <a href= ""https://eur-lex.europa.eu/
 juvenile_title,juvenile
 key_title,Key
 kingdom_title,kingdom
+kpi_established_title,Established
+kpi_top_origin_title,Top origin
+kpi_top_pathway_title,Top pathway
+kpi_total_taxa_title,Taxa
 last_observed_title,year of last observation
 left_title,left
 legend_title,Legend

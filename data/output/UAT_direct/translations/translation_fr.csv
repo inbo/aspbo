@@ -819,6 +819,10 @@ is_union_title,"L'espèce ce est incluse dans <a href=""https://eur-lex.europa.e
 juvenile_title,juvénile
 key_title,NA
 kingdom_title,règne
+kpi_established_title,Établis
+kpi_top_origin_title,Origine principale
+kpi_top_pathway_title,Voie principale
+kpi_total_taxa_title,Taxons
 last_observed_title,année de dernière observation
 left_title,gauche
 legend_title,Légende
