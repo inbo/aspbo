@@ -23,7 +23,7 @@ jobs:
       fail-fast: false
       matrix:
         config:
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             r: 'release'
             rspm: 'https://packagemanager.posit.co/cran/__linux__/noble/latest'
 
@@ -73,7 +73,7 @@ jobs:
         id: r-cache
         with:
           path: ${{ env.R_LIBS_USER }}
-          key: ${{ runner.os }}-r-${{ matrix.config.r }}-${{ hashFiles('src/get_GRIIS/install_packages_get_griis.R', 'src/install_alienSpecies.R') }}-${{ inputs.reinstall_packages == true && github.run_id || '3' }}
+          key: ${{ runner.os }}-r-${{ matrix.config.r }}-${{ hashFiles('src/get_GRIIS/install_packages_get_griis.R', 'src/install_alienSpecies.R') }}-${{ inputs.reinstall_packages == true && github.run_id || '4' }}
           restore-keys: |
             ${{ inputs.reinstall_packages != true && format('{0}-r-{1}-', runner.os, matrix.config.r) || 'no-restore-when-reinstalling' }}
 
