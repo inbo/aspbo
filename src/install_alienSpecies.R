@@ -22,6 +22,12 @@ if(!requireNamespace("aws.ec2metadata", quietly = TRUE)){
                            dependencies = TRUE)
 }
 
+Sys.setenv(ARROW_R_DEV = "true")
+install.packages("arrow", repos = "https://cloud.r-project.org")
+
+remotes::install_version("slickR",
+                         version = "0.6.0",
+                         repos = "https://cran.r-project.org")
 remotes::install_github("trafficonese/leaflet.extras", force = TRUE)
 remotes::install_github("inbo/INBOtheme@v0.5.9", force = TRUE)
 remotes::install_github("inbo/alien-species-portal@uat", 
