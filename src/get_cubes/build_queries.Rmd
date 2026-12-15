@@ -13,6 +13,11 @@ library(dplyr)
 library(rgbif)
 ```
 
+```{r set testing}
+testing <- TRUE
+```
+
+
 ```{r get griis checklist}
 # Get the griis checklist
 griis_checklist <- read_delim("data/output/UAT_processing/data_input_checklist_indicators.tsv", 
@@ -111,6 +116,10 @@ for(rank in ranks){
                      griis_checklist_split[["VARIETY"]]$col_taxon_key)
   }else{
     nubKey_list <- griis_checklist_split[[rank]]$col_taxon_key
+  }
+  
+  if(interactive() && testing){
+    nubKey_list <- nubKey_list[1:2]
   }
   
   # get query file
