@@ -19,6 +19,7 @@ library(readr)
 library(magrittr)
 library(dplyr)
 library(testthat)
+library(httr2)
 
 print(paste("rgbif version:", packageVersion("rgbif")))
 ```
@@ -128,8 +129,6 @@ if(num_active_downloads < 3){
 ```
 
 ```{r test connection}
-library(httr2)
-
 resp <- request("https://api.gbif.org/v1/occurrence/download/request/validate") |>
   req_body_json(list(
     format = "SQL_TSV_ZIP",
