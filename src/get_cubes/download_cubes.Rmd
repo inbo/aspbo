@@ -18,6 +18,8 @@ library(rgbif)
 library(readr)
 library(magrittr)
 library(dplyr)
+
+print(paste("rgbif version:", packageVersion("rgbif")))
 ```
 
 ```{r build query path, message=NA}
