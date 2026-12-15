@@ -794,6 +794,7 @@ gender_title,Sexe
 get_table_pathways_description,"Ce tableau montre le nombre d'espèces introduites et (au maximum) cinq exemples par catégorie de voie d'introduction et ses sous-catégories correspondantes, comme spécifié dans <a href='https://www.cbd.int/doc/c/9d85/3bc5/d640f059d03acd717602cd76/sbstta-22-inf-09-en.pdf' target='_blank'>les catégories CBD</a>."
 get_table_pathways_title,Nombre d'espèces introduites par voie d'introduction
 gewest_title,région
+go_to_dashboard_title,Aller au tableau de bord
 graph_title,Figure
 group_title,groupe
 habitat_title,habitat

@@ -803,6 +803,7 @@ get_table_pathways_description,"This table displays the number of introduced spe
  <a href=""https://www.cbd.int/doc/c/9d85/3bc5/d640f059d03acd717602cd76/sbstta-22-inf-09-en.pdf"" target = ""_blank"">CBD categories</a>."
 get_table_pathways_title,Number of introduced species per introduction pathway
 gewest_title,region
+go_to_dashboard_title,Go to dashboard
 graph_title,Figure
 group_title,group
 habitat_title,habitat

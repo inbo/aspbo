@@ -799,6 +799,7 @@ get_table_pathways_description,"Deze tabel toont het aantal geïntroduceerde soo
  <a href=""https://www.cbd.int/doc/c/9d85/3bc5/d640f059d03acd717602cd76/sbstta-22-inf-09-en.pdf"" target = ""_blank"">de CBD categorieën</a>."
 get_table_pathways_title,Aantal geïntroduceerde soorten per introductieroute
 gewest_title,gewest
+go_to_dashboard_title,Ga naar dashboard
 graph_title,Figuur
 group_title,groep
 habitat_title,habitat
