@@ -160,6 +160,10 @@ class_keys <- griis_checklist |>
   distinct(col_class_key) |> 
   pull()
 
+if(interactive() && testing && length(class_keys) > 2){
+    class_keys <- class_keys[1:2]
+  }
+
 # get class base query
 class_query <- gsub(pattern = "  ", replacement = "", paste0(readLines("data/input/belgium_class_base.txt"), collapse = " "))
 
