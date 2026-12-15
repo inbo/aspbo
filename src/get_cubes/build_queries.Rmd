@@ -14,7 +14,7 @@ library(rgbif)
 ```
 
 ```{r set testing}
-testing <- TRUE
+testing <- FALSE
 ```
 
 
