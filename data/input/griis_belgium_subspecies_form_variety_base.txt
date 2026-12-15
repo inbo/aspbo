@@ -16,7 +16,7 @@
   FROM
     occurrence
   WHERE  
-    occurrenceStatus = 'PRESENT'
+    occurrenceStatus IN ('PRESENT', 'DETECTED')
     AND taxonKey IN (<--nubkeys-->)
     AND countrycode = 'BE'
     AND year >= 1900
@@ -37,10 +37,15 @@
       'unconfirmed - not reviewed',
       'validation requested'
       ) OR identificationVerificationStatus IS NULL)
-    AND COALESCE(coordinateUncertaintyInMeters, 1000) <= 10000
+    AND COALESCE(coordinateUncertaintyInMeters, 1000) <= 10000 
   GROUP BY
     year,
-    eeaCellCode,
+    GBIF_EEARGCode(
+	 1000,
+	 decimalLatitude,
+	 decimalLongitude,
+	 COALESCE(coordinateUncertaintyInMeters, 1000)
+	),
     classKey,
     class,
     taxonKey,
@@ -48,4 +53,4 @@
   ORDER BY
     year DESC,
     eeaCellCode ASC,
-    taxonKey ASC;
+    taxonKey ASC

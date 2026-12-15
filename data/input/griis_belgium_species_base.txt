@@ -16,7 +16,7 @@ SELECT
   FROM
     occurrence
   WHERE  
-    occurrenceStatus = 'PRESENT'
+    occurrenceStatus IN ('PRESENT', 'DETECTED')
     AND speciesKey IN (<--nubkeys-->)
     AND countrycode = 'BE'
     AND year >= 1900
@@ -38,10 +38,15 @@ SELECT
       'unconfirmed - not reviewed',
       'validation requested'
       ) OR identificationVerificationStatus IS NULL)
-    AND COALESCE(coordinateUncertaintyInMeters, 1000) <= 10000
+    AND COALESCE(coordinateUncertaintyInMeters, 1000) <= 10000 
   GROUP BY
     year,
-    eeaCellCode,
+    GBIF_EEARGCode(
+	 1000,
+	 decimalLatitude,
+	 decimalLongitude,
+	 COALESCE(coordinateUncertaintyInMeters, 1000)
+	),
     classKey,
     class,
     speciesKey,
@@ -49,4 +54,4 @@ SELECT
   ORDER BY
     year DESC,
     eeaCellCode ASC,
-    speciesKey ASC;
+    speciesKey ASC
