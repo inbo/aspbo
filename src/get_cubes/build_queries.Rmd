@@ -118,7 +118,7 @@ for(rank in ranks){
     nubKey_list <- griis_checklist_split[[rank]]$col_taxon_key
   }
   
-  if(interactive() && testing){
+  if(interactive() && testing && length(nubKey_list) > 2){
     nubKey_list <- nubKey_list[1:2]
   }
   
