@@ -179,7 +179,7 @@ class_keys <- griis_checklist |>
   pull()
 
 if(interactive() && testing && length(class_keys) > 2){
-  class_keys <- class_keys[1:2]
+  class_keys <- sample(class_keys, 2)
 }
 
 # get class base query
