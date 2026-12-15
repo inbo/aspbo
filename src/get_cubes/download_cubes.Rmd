@@ -18,6 +18,7 @@ library(rgbif)
 library(readr)
 library(magrittr)
 library(dplyr)
+library(testthat)
 
 print(paste("rgbif version:", packageVersion("rgbif")))
 ```
@@ -160,6 +161,10 @@ occ_download_wait(cube)
 
 data <- occ_download_get(cube, overwrite = TRUE) %>%
   occ_download_import() 
+
+test_that("data is not empty", {
+  expect_gt(nrow(data), 0)
+})
 
 if(rank == "CLASS"){
   data <- data %>% 
