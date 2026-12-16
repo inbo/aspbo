@@ -811,6 +811,7 @@ habitats_title,Habitats
 hideGlobe_title,Hide globe
 icons_title,Icons
 images_title,Images
+inProtectedAreas_title,in protected areas
 includeMissing_title,include missing
 incomplete_out_title,Incomplete outputs
 indicator_introduction_year_description,"This graph displays a timeseries of the number of newly introduced alien species in Belgium. Dots represent the number of introduced alien species in a given year (if data are available) based on the date of first observation of the species indicated on the <a href=""https://www.gbif.org/dataset/6d9e952f-948c-4483-9807-575348147c7e"" target=""_blank""> GRIIS checklist</a>. The overall trend, fitted using a LOESS model, is highlighted in  <b style=""color:#356196ff;"">blue</b>, while the <b style=""color:#94a7baff;"">blue shaded area</b> represents the 95% confidence interval."

@@ -802,6 +802,7 @@ habitats_title,Habitats
 hideGlobe_title,Masquer la carte
 icons_title,Icônes
 images_title,Images
+inProtectedAreas_title,dans les zones protégées
 includeMissing_title,y compris manquant
 incomplete_out_title,Sortie incomplète
 indicator_introduction_year_description,"Ce graphique présente une série chronologique du nombre d'espèces exotiques nouvellement introduites en Belgique. Les points indiquent le nombre d'espèces introduites pour une année donnée (si des données sont disponibles), basé sur la date de la première observation de l'espèce, comme indiqué dans la <a href=""https://www.gbif.org/dataset/6d9e952f-948c-4483-9807-575348147c7e\"" target=""_blank"">liste de contrôle GRIIS</a>. La tendance générale, ajustée à l'aide d'un modèle LOESS, est représentée en <b style=""color:#356196ff;"">bleu</b>, tandis que la zone <b style=""color:#94a7baff;"">ombrée en bleu</b> indique l'intervalle de confiance à 95%."
