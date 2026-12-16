@@ -79,7 +79,8 @@ for(t in taxon_keys){
       ungroup() %>% 
       complete(language = c("en", "fr", "nl")) %>%
       mutate(taxonKey = t,
-             vernacular_name = coalesce(vernacular_name, spec_name)) %>% 
+             vernacular_name = coalesce(vernacular_name, spec_name),
+             vernacular_name = gsub('"', '', vernacular_name, fixed = TRUE)) %>% 
       pivot_wider(id_cols = taxonKey,
                   names_from = language,
                   names_prefix = "vernacular_name_",
