@@ -18,6 +18,10 @@ library(rgbif)
 library(readr)
 library(magrittr)
 library(dplyr)
+library(testthat)
+library(httr2)
+
+print(paste("rgbif version:", packageVersion("rgbif")))
 ```
 
 ```{r build query path, message=NA}
@@ -124,6 +128,19 @@ if(num_active_downloads < 3){
 }
 ```
 
+```{r test connection}
+resp <- request("https://api.gbif.org/v1/occurrence/download/request/validate") |>
+  req_body_json(list(
+    format = "SQL_TSV_ZIP",
+    sql = query
+  )) |>
+  req_error(is_error = \(resp) FALSE) |>
+  req_perform()
+
+cat("Status:", resp_status(resp), "\n")
+cat(resp_body_string(resp), "\n")
+```
+
 ```{r initiate download}
 cube <- occ_download_sql(q = query, 
                          format = "SQL_TSV_ZIP",
@@ -143,6 +160,10 @@ occ_download_wait(cube)
 
 data <- occ_download_get(cube, overwrite = TRUE) %>%
   occ_download_import() 
+
+test_that("data is not empty", {
+  expect_gt(nrow(data), 0)
+})
 
 if(rank == "CLASS"){
   data <- data %>% 

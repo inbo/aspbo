@@ -13,6 +13,11 @@ library(dplyr)
 library(rgbif)
 ```
 
+```{r set testing}
+testing <- FALSE
+```
+
+
 ```{r get griis checklist}
 # Get the griis checklist
 griis_checklist <- read_delim("data/output/UAT_processing/data_input_checklist_indicators.tsv", 
@@ -21,10 +26,16 @@ griis_checklist <- read_delim("data/output/UAT_processing/data_input_checklist_i
   distinct(nubKey, rank, classKey)
 ```
 
-```{r complete col_info}
-# Read old col_info
+```{r Read old col_info}
 col_info_old <- read_csv("./data/interim/gbif_col_translation.csv") 
+```
 
+```{r Reset old col_info, eval=FALSE}
+col_info_old <- col_info_old |> 
+  filter(FALSE)
+```
+
+```{r complete col_info}
 # Extract keys not yet on old col_info
 to_translate_keys <- griis_checklist |> 
   filter(!nubKey %in% col_info_old$nubKey) |> 
@@ -41,20 +52,32 @@ if(length(to_translate_keys) > 0){
   
   # Translate the key
   for(t in to_translate_keys){
+    print(paste0("Classifying: ", t))
+    
     classKey <- rgbif::name_usage(key = t)$data$classKey
     
     col_data <- rgbif::gbif_to_col(key = t)
     
     col_taxon_key <- col_data$usage$key
     
-    col_class_key <- col_data$classification |> 
+    col_class_key_df <- col_data$classification |> 
       as.data.frame() 
     
-    if("key.7" %in% colnames(col_class_key)){
-      col_class_key <- col_class_key |> 
-        select(class_key = key.7) |> 
-        pull()
-    }else{
+    col_class_key <- NA_character_
+    
+    if(nrow(col_class_key_df) > 0){
+      for(i in 1:ncol(col_class_key_df)){
+        col_value <- col_class_key_df[,i]
+        
+        if(col_value == "CLASS"){
+          col_class_key <- col_class_key_df[,i - 2]
+          print(paste0("Classkey : ", col_class_key, 
+                       " found for taxon ", t))
+        }
+      }
+    }
+    
+    if(is.na(col_class_key)){
       warning(paste0("No class info found for ", t))
       col_class_key <- NA_character_
     }
@@ -113,6 +136,10 @@ for(rank in ranks){
     nubKey_list <- griis_checklist_split[[rank]]$col_taxon_key
   }
   
+  if(interactive() && testing && length(nubKey_list) > 2){
+    nubKey_list <- nubKey_list[1:2]
+  }
+  
   # get query file
   query_file <- paste0("data/input/griis_belgium_", tolower(rank), "_base.txt")
   if(file.exists(query_file)){
@@ -150,6 +177,10 @@ class_keys <- griis_checklist |>
   filter(!is.na(col_class_key)) |> 
   distinct(col_class_key) |> 
   pull()
+
+if(interactive() && testing && length(class_keys) > 2){
+  class_keys <- sample(class_keys, 2)
+}
 
 # get class base query
 class_query <- gsub(pattern = "  ", replacement = "", paste0(readLines("data/input/belgium_class_base.txt"), collapse = " "))

@@ -3,7 +3,7 @@ library(magrittr)
 
 # run step 1 of Trias workflow ####
 tempR <- tempfile(fileext = ".R")
-knitr::purl("https://raw.githubusercontent.com/trias-project/indicators/main/src/01_get_data_input_checklist_indicators.Rmd", output=tempR)
+knitr::purl("./src/get_GRIIS/01_get_data_input_checklist_indicators.Rmd", output=tempR)
 source(tempR)
 unlink(tempR)
 
@@ -20,7 +20,7 @@ print("download successful >> initiating processing")
 
 # run GRIIS_processing script ####
 tempR <- tempfile(fileext = ".R")
-knitr::purl("./src/GRIIS_processing.Rmd", output=tempR)
+knitr::purl("./src/get_GRIIS/GRIIS_processing.Rmd", output=tempR)
 source(tempR)
 unlink(tempR)
 
