@@ -24,7 +24,9 @@ source("./src/helper_functions/check_expected_taxa.R")
 ```
 
 ```{r read data}
-checklist_raw <- read_delim("data/output/UAT_processing/data_input_checklist_indicators.tsv", 
+getwd()
+
+checklist_raw <- read_delim("./data/interim/data_input_checklist_indicators_interim.tsv", 
                             delim = "\t", escape_double = FALSE, 
                             trim_ws = TRUE) %>% 
   select(-contains("vernacular_name_"))

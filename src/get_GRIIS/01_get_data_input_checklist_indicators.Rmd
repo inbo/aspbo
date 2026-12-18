@@ -659,7 +659,7 @@ write_tsv(merged_info_mpd,
           file = here::here(
             "data",
             "interim",
-            "data_input_checklist_indicators.tsv"
+            "data_input_checklist_indicators_interim.tsv"
           ),
           na = ""
 )
