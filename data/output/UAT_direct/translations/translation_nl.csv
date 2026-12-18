@@ -674,13 +674,13 @@ all_out_title,"Het portaal bevat gegevens over waarnemingen, indicatoren, beheer
 all_title,Alle
 andMissing_title,en ontbrekend
 and_title,en
-apply_gamObservations_description,"<p>Gegeneraliseerd Additief Model (GAM) gebaseerd op het aantal waarnemingen van een soort.</p> 
-<p>Dit model is gebaseerd op de <a href=""https://doi.org/10.5281/zenodo.3632749"" target=""_blank"">Occurrence cubes voor niet-inheemse taxa in België en Europa.</a>
-<p>De zwarte punten geven het aantal waarnemingen van de soort weer per jaar. De trendlijn toont het verloop volgens een GAM, gebaseerd op deze waarnemingen. De kleuren geven de status van opkomst voor een bepaald jaar weer: <b style=""color: green;"">groene</b> bollen geven aan dat de soort niet opkomend is, <b style=""color: orange;"">oranje</b> dat de soort mogelijk opkomend is, <b style=""color: red;"">rode</b> dat de soort opkomend is en <b style=""color: grey;"">grijze</b> dat het model geen uitsluitsel kan geven.</p>
+apply_gamObservations_description,"<p>Gegeneraliseerd Additief Model (GAM) gebaseerd op het aantal waarnemingen van een soort (links) of het aantal bezette hokken (rechts).</p> 
+<p>Dit model is gebaseerd op de <a href=""https://doi.org/10.5281/zenodo.3632749"" target=""_blank"">Occurrence cubes voor niet-inheemse taxa in België en Europa.</a></p>
+<p>De zwarte punten geven het aantal waarnemingen (links) of het aantal bezette hokken (rechts) van de soort weer per jaar. De trendlijn toont het verloop volgens een GAM, gebaseerd op deze waarnemingen. De kleuren geven de status van opkomst voor een bepaald jaar weer: <b style=""color: green;"">groene</b> bollen geven aan dat de soort niet opkomend is, <b style=""color: orange;"">oranje</b> dat de soort mogelijk opkomend is, <b style=""color: red;"">rode</b> dat de soort opkomend is en <b style=""color: grey;"">grijze</b> dat het model geen uitsluitsel kan geven.</p>
 <p>Dit model kan gecorrigeerd worden op basis van waarnemers bias<sup>1</sup> en kan specifiek gelopen worden voor beschermde Natura2000 gebieden<sup>2</sup>.</p>
 <p><i><sup>1</sup>Het aantal waarnemingen wordt gecorrigeerd ten opzichte van het aantal waarnemingen van de klasse van de soort (bv. in het geval van Cyperus eragrostis (<a href=""https://www.gbif.org/species/2715482"" target = ""_blank"">2715482</a>) worden waarnemingen van andere Liliopsida (<a href=""https://www.gbif.org/species/196"" target = ""_blank"">196</a>) in rekening gebracht).</i></br><i><sup>2</sup>Enkel waarnemingen waarvan de 1x1km gridcel overlapt met een Natura2000-gebied worden in rekening gebracht. Elke waarneming wordt toegewezen aan een willekeurige gridcel op basis van de nauwkeurigheid van de gerapporteerde locatie. Hierdoor kan het resultaat van het GAM-model voor Natura2000 gebieden licht variëren na een update.</i>
-</p>Voor meer informatie over de gebruikte methode kan u steeds  <a href=""https://trias-project.github.io/indicators/07_occurrence_indicators_modelling.html"" target = ""_blank""> de documentatie van de TrIAS indicatoren</a> raadplegen."
-apply_gamObservations_title,Status van opkomst (GAM) - Gemodelleerd aantal waarnemingen
+</p>Voor meer informatie over de gebruikte methode kan u steeds <a href=""https://trias-project.github.io/indicators/07_occurrence_indicators_modelling.html"" target = ""_blank"">de documentatie van de TrIAS indicatoren</a> raadplegen."
+apply_gamObservations_title,Status van opkomst (GAM)
 apply_gamOccupancy_description,"<p>Gegeneraliseerd Additief Model (GAM) gebaseerd op de oppervlakte die bezet wordt door een soort.</p> 
 <p>Dit model is gebaseerd op de <a href=""https://doi.org/10.5281/zenodo.3632749"" target=""_blank"">Occurrence cubes voor niet-inheemse taxa in België en Europa.</a>
 <p>De zwarte punten geven het aantal bezette hokken van de soort weer per jaar. De trendlijn geeft de GAM gebaseerd op de graad van bezetting weer. De kleuren geven de status van opkomst voor een bepaald jaar weer. <b style=""color: green;"">Groene</b> bollen geven aan dat de soort niet opkomend is, <b style=""color: orange;"">oranje</b> dat de soort mogelijk opkomend is, <b style=""color: red;"">rode</b> dat de soort opkomend is en <b style=""color: grey;"">grijze</b> dat het model geen uitsluitsel kan geven.</p>
@@ -782,6 +782,8 @@ examples_title,voorbeelden
 extinct_title,uitgestorven
 failing_title,falend
 family_title,familie
+faq_categories_title,Categorieën
+faq_description,"Vind antwoorden over de functionaliteiten van het portaal, data downloads, exports en gerelateerde projecten."
 faq_title,FAQ
 female_title,vrouwelijk
 first_observed_title,jaar van eerste waarneming
@@ -797,6 +799,7 @@ get_table_pathways_description,"Deze tabel toont het aantal geïntroduceerde soo
  <a href=""https://www.cbd.int/doc/c/9d85/3bc5/d640f059d03acd717602cd76/sbstta-22-inf-09-en.pdf"" target = ""_blank"">de CBD categorieën</a>."
 get_table_pathways_title,Aantal geïntroduceerde soorten per introductieroute
 gewest_title,gewest
+go_to_dashboard_title,Ga naar dashboard
 graph_title,Figuur
 group_title,groep
 habitat_title,habitat
@@ -804,6 +807,7 @@ habitats_title,Habitats
 hideGlobe_title,Verberg landkaart
 icons_title,Iconen
 images_title,Beelden
+inProtectedAreas_title,in beschermde gebieden
 includeMissing_title,inclusief ontbrekend
 incomplete_out_title,Onvolledige output
 indicator_introduction_year_description,"Deze grafiek geeft een tijdsreeks weer van het aantal nieuw geïntroduceerde uitheemse soorten in België. De punten geven het aantal geïntroduceerde soorten weer voor een specifiek jaar (indien gegevens beschikbaar zijn), gebaseerd op de datum van de eerste waarneming van de soort zoals aangeven in de <a href=""https://www.gbif.org/dataset/6d9e952f-948c-4483-9807-575348147c7e\"" target=""_blank""> GRIIS-checklist </a>. De algemene trend, gefit met behulp van een LOESS-model, wordt weergegeven in <b style=""color:#356196ff;"">blauw</b>, terwijl het <b style=""color:#94a7baff;"">blauw gearceerde gebied</b> het 95% betrouwbaarheidsinterval aangeeft."
@@ -822,6 +826,10 @@ is_union_title,"De soort is opgenomen in <a href=""https://eur-lex.europa.eu/leg
 juvenile_title,juveniel
 key_title,NA
 kingdom_title,rijk
+kpi_established_title,Gevestigd
+kpi_top_origin_title,Belangrijkste herkomst
+kpi_top_pathway_title,Belangrijkste introductieweg
+kpi_total_taxa_title,Taxa
 last_observed_title,jaar van laatste waarneming
 left_title,links
 legend_title,Legende
@@ -972,6 +980,7 @@ onbekend_title,onbekend
 only_obs_title,"Het portaal bevat gegevens over waarnemingen, indicatoren en (voor Unielijstsoorten) rapportage."
 order_title,orde
 origin_title,Oorsprong
+other_db_description,Ontdek gerelateerde dashboards over invasieve uitheemse soorten in België.
 other_db_title,Andere dashboards
 parameters_title,Parameters
 pathway_level1_title,Categorie van introductieroute
@@ -1057,6 +1066,7 @@ stowaway_ship_title,Meeliften op schepen / boten (excl. ballastwater en aangroei
 stowaway_title,TRANSPORT - verstekeling
 stowaway_unknown_title,Verstekeling (niet gespecificeerd)
 stowaway_vehicles_title,"Voertuigen (auto's, treinen, ...)"
+subcategories_title,Subcategorieën
 succesvol_title,succesvol
 sum_title,aantal
 summarizeBy_title,samenvatten per
