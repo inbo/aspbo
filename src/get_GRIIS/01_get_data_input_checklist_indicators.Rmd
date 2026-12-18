@@ -36,7 +36,7 @@ library(trias) # To get indicator functionalities
 
 Get taxa from the published unified checklist, the [*Global Register of Introduced and Invasive Species - Belgium*](https://www.gbif.org/dataset/6d9e952f-948c-4483-9807-575348147c7e):
 
-```{r}
+```{r download verbatim checklist}
 GRIIS_checklist_folder <- "./data/input/GRIIS_checklist/"
 
 download.file(url = "https://ipt.inbo.be/archive.do?r=unified-checklist",
