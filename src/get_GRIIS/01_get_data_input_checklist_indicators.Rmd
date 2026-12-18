@@ -25,7 +25,6 @@ Load libraries:
 library(tidyverse) # To do data science
 library(tidylog) # To provide feedback on dplyr functions
 library(janitor) # To clean column names
-library(here) # To find files
 library(rgbif) # To get taxa from publisehd unified checklist
 library(trias) # To get indicator functionalities
 ```
@@ -656,11 +655,7 @@ The data.frame `merged_info` is saved as output file:
 
 ```{r save_data_output, eval=FALSE}
 write_tsv(merged_info_mpd, 
-          file = here::here(
-            "data",
-            "interim",
-            "data_input_checklist_indicators_interim.tsv"
-          ),
+          file = "./data/interim/data_input_checklist_indicators_interim.tsv",
           na = ""
 )
 ```
