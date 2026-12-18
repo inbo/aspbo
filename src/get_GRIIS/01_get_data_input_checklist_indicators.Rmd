@@ -621,12 +621,18 @@ merged_info_mpd %>%
   distinct(pathway_level1, pathway_level2) %>%
   arrange(pathway_level1)
 ```
+
+```{r taxa missing from final dataframe}
+source("./src/helper_functions/check_expected_taxa.R")
+
+check_expected_taxa(expected_taxa = c(2376461))
+```
 # Save data
 
 The data.frame `merged_info` is saved as output file:
 
 ```{r save_data_output, eval=FALSE}
-write_tsv(merged_info, 
+write_tsv(merged_info_mpd, 
           file = here::here(
             "data",
             "interim",
