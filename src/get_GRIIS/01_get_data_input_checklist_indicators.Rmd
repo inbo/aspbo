@@ -578,12 +578,7 @@ We split `pathway` in `pathway_level1` and `pathway_level2` assigning value `unk
 Full mapping:
 ```{r read template}
 griis_checklist_template <- read_tsv(
-  file = here::here(
-    "data",
-    "output",
-    "UAT_processing",
-    "data_input_checklist_indicators.tsv"
-  ),
+  file = "./data/output/UAT_processing/data_input_checklist_indicators.tsv",
   na = ""
 ) |> 
   select(-c(vernacular_name_en, 
