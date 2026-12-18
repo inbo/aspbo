@@ -189,7 +189,7 @@ alienSpecies::createTabularData(dataDir = cube_path,
 
 ```{r run GRIIS processing}
 tempR <- tempfile(fileext = ".R")
-knitr::purl("./src/GRIIS_processing.Rmd", output=tempR)
+knitr::purl("./src/get_GRIIS/GRIIS_processing.Rmd", output=tempR)
 source(tempR)
 unlink(tempR)
 
