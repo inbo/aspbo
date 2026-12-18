@@ -3,8 +3,6 @@ library(magrittr)
 
 # remove existing data ####
 file.remove("./data/interim/data_input_checklist_indicators_interim.tsv")
-file.remove("data/output/UAT_processing/data_input_checklist_indicators.tsv")
-
 
 # run step 1 of Trias workflow ####
 # modified for aspbo

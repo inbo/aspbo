@@ -291,6 +291,10 @@ check_expected_taxa(expected_taxa = c(2376461),
                     data = checklist)
 ```
 
+```{r}
+file.remove("data/output/UAT_processing/data_input_checklist_indicators.tsv")
+```
+
 ```{r export}
 write_delim(checklist, 
             "data/output/UAT_processing/data_input_checklist_indicators.tsv", 
