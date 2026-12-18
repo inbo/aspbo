@@ -19,11 +19,20 @@ library(testthat)
 library(alienSpecies)
 ```
 
+```{r FUN: check_expected_taxa}
+source("./src/helper_functions/check_expected_taxa.R")
+```
+
 ```{r read data}
 checklist_raw <- read_delim("data/output/UAT_processing/data_input_checklist_indicators.tsv", 
                             delim = "\t", escape_double = FALSE, 
                             trim_ws = TRUE) %>% 
   select(-contains("vernacular_name_"))
+```
+
+```{r}
+check_expected_taxa(expected_taxa = c(2376461), 
+                    data = checklist_raw)
 ```
 
 ```{r add vernicular names}
@@ -162,6 +171,13 @@ if(nrow(missing_scientific_names) > 0){
 }
 ```
 
+```{r}
+check_expected_taxa(expected_taxa = c(2376461), 
+                    data = all_vernicular_names |> 
+                      rename(nubKey = taxonKey))
+```
+
+
 # Recalculate the last observation year
 Sometimes the last observation year on the GRIIS checklist is not the same as 
 the last observation year in the occurrence data. This is because the GRIIS
@@ -258,15 +274,24 @@ test_that("A new rank was detected in GRIIS checklist", {
 })
 ```
 
-```{r join data & export}
+```{r join data}
 checklist <- checklist_raw %>% 
   left_join(all_vernicular_names, by = c("nubKey" = "taxonKey")) %>% 
   left_join(occurrence_data, by = c("nubKey" = "taxonKey", "locality" = "region")) %>%
   mutate(last_observed = case_when(is.na(last_observed) ~ last_observed_recalc,
                                    last_observed_recalc > last_observed ~ last_observed_recalc,
                                    TRUE ~ last_observed)) %>%
-  select(-last_observed_recalc) %>%
-write_delim("data/output/UAT_processing/data_input_checklist_indicators.tsv", 
+  select(-last_observed_recalc)
+```
+
+```{r}
+check_expected_taxa(expected_taxa = c(2376461), 
+                    data = checklist)
+```
+
+```{r export}
+write_delim(checklist, 
+            "data/output/UAT_processing/data_input_checklist_indicators.tsv", 
             delim = "\t")
 ```
 
