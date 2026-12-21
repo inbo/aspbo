@@ -508,9 +508,11 @@ for(t in dup_taxonKeys$taxonKey){
     add_row(taxonKey = t,
             scientificName = scientificName)
 }
+
 keys_completed <- keys_completed |> 
   left_join(dup_taxonKeys_renamed, by = "taxonKey") |> 
   mutate(scientificName = coalesce(scientificName.y, scientificName.x)) |> 
+  select(-scientificName.y, -scientificName.x) |> 
   distinct(taxonKey, scientificName, .keep_all = TRUE)
 
 write_delim(keys_completed, keys_path, ",", quote = "needed")
