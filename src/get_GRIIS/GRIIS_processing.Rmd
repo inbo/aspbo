@@ -297,7 +297,7 @@ file.remove("data/output/UAT_processing/data_input_checklist_indicators.tsv")
 
 ```{r export}
 write_delim(checklist, 
-            "data/output/UAT_processing/data_input_checklist_indicators.tsv", 
+            "./data/output/UAT_processing/data_input_checklist_indicators.tsv", 
             delim = "\t")
 ```
 

@@ -648,7 +648,7 @@ check_expected_taxa(expected_taxa = c(2376461))
 
 The data.frame `merged_info` is saved as output file:
 
-```{r save_data_output, eval=FALSE}
+```{r save_data_output}
 write_tsv(merged_info_mpd, 
           file = "./data/interim/data_input_checklist_indicators_interim.tsv",
           na = ""
