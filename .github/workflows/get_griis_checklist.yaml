@@ -88,8 +88,27 @@ jobs:
         with:
           github_token: ${{ secrets.AUTOMATISATION }}
           commit_prefix: "[AUTO]"
-          commit_message: "update griis checklist"
+          commit_message: "download griis checklist"
           target_branch: automatic-griis-checklist
+          
+      - name: Process GRIIS checklist
+        run: |
+          source("src/get_GRIIS/process_griis_checklist.R")
+        shell: Rscript {0}
+        env:
+          S3_BUCKET: ${{ secrets.S3_BUCKET }}
+          gbif_user: ${{ secrets.GBIF_USER }}
+          email: ${{ secrets.GBIF_EMAIL }}
+          gbif_pwd: ${{ secrets.GBIF_PWD }}
+          USERNAME: ${{ secrets.USERNAME }}
+          amiabot: ${{ secrets.AMIABOT }}
+          
+      - name: Commit and push changes
+        uses: devops-infra/action-commit-push@fc0511fd56cf2eb2631a9601dbc45299de406564 # v0.11.1
+        with:
+          github_token: ${{ secrets.AUTOMATISATION }}
+          commit_prefix: "[AUTO]"
+          commit_message: "process griis checklist"
 
       - name: Get branch name
         run: |
