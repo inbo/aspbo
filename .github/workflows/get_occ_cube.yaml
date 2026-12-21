@@ -126,11 +126,21 @@ jobs:
           source("src/get_cubes/install_packages_cube_extra.R")
         shell: Rscript {0}
         
+      - name: Clear existing cube queries
+        run: |
+         mkdir -p ./data/interim/cube_queries/
+         rm -rf ./data/interim/cube_queries/*
+        
       - name: download queries
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with: 
           path: ./data/interim/cube_queries/
           merge-multiple: true #to make sure artifacts are downloaded into correct folder and not /artifact-name
+          
+      - name: Check downloaded files
+        run: |
+         echo "Files present after download:"
+         ls -la ./data/interim/cube_queries/
           
       - name: download cubes
         run: |
