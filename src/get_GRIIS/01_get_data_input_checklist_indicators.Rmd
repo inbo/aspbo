@@ -25,7 +25,6 @@ Load libraries:
 library(tidyverse) # To do data science
 library(tidylog) # To provide feedback on dplyr functions
 library(janitor) # To clean column names
-library(here) # To find files
 library(rgbif) # To get taxa from publisehd unified checklist
 library(trias) # To get indicator functionalities
 ```
@@ -36,8 +35,13 @@ library(trias) # To get indicator functionalities
 
 Get taxa from the published unified checklist, the [*Global Register of Introduced and Invasive Species - Belgium*](https://www.gbif.org/dataset/6d9e952f-948c-4483-9807-575348147c7e):
 
-```{r}
+```{r download verbatim checklist}
 GRIIS_checklist_folder <- "./data/input/GRIIS_checklist/"
+
+verbatim_checklist_files_pre <- list.files(GRIIS_checklist_folder, 
+                                       full.names = TRUE)
+
+file.remove(verbatim_checklist_files_pre)
 
 download.file(url = "https://ipt.inbo.be/archive.do?r=unified-checklist",
               destfile = "./data/input/GRIIS_checklist.zip",
@@ -48,6 +52,24 @@ dir.create(GRIIS_checklist_folder, recursive = TRUE)
 unzip(zipfile = "./data/input/GRIIS_checklist.zip",
       exdir = GRIIS_checklist_folder,
       overwrite = TRUE)
+
+verbatim_checklist_files_post <- list.files(GRIIS_checklist_folder, 
+                                       full.names = TRUE)
+
+print(verbatim_checklist_files_post)
+
+needed_files <- c("taxon.txt", 
+                  "distribution.txt", 
+                  "description.txt")
+
+missing_files <- setdiff(needed_files, basename(verbatim_checklist_files_post))
+
+testthat::test_that("All needed files are present", {
+  testthat::expect_true(
+    length(missing_files) == 0,
+    info = paste("Missing files:", paste(missing_files, collapse = ", "))
+  )
+})
 ```
 
 ```{r get_data_unified_checklist}
@@ -556,12 +578,7 @@ We split `pathway` in `pathway_level1` and `pathway_level2` assigning value `unk
 Full mapping:
 ```{r read template}
 griis_checklist_template <- read_tsv(
-  file = here::here(
-    "data",
-    "output",
-    "UAT_processing",
-    "data_input_checklist_indicators.tsv"
-  ),
+  file = "./data/output/UAT_processing/data_input_checklist_indicators.tsv",
   na = ""
 ) |> 
   select(-c(vernacular_name_en, 
@@ -621,17 +638,19 @@ merged_info_mpd %>%
   distinct(pathway_level1, pathway_level2) %>%
   arrange(pathway_level1)
 ```
+
+```{r taxa missing from final dataframe}
+source("./src/helper_functions/check_expected_taxa.R")
+
+check_expected_taxa(expected_taxa = c(2376461))
+```
 # Save data
 
 The data.frame `merged_info` is saved as output file:
 
-```{r save_data_output, eval=FALSE}
-write_tsv(merged_info, 
-          file = here::here(
-            "data",
-            "interim",
-            "data_input_checklist_indicators.tsv"
-          ),
+```{r save_data_output}
+write_tsv(merged_info_mpd, 
+          file = "./data/interim/data_input_checklist_indicators_interim.tsv",
           na = ""
 )
 ```
