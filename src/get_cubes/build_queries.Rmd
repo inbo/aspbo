@@ -110,9 +110,9 @@ griis_checklist <- griis_checklist |>
 
 ```{r split griis_checklist}
 # Split into dataframes based on rank
-griis_checklist_split <- griis_checklist |> 
-  filter(!is.na(col_taxon_key)) |> 
-  split(griis_checklist$rank)
+griis_checklist_redux <- griis_checklist |> 
+  filter(!is.na(col_taxon_key))
+griis_checklist_split <- split(griis_checklist_redux, griis_checklist_redux$rank)
 ```
 
 ```{r download rank cubes}
