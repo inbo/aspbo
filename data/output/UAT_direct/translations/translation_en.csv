@@ -674,17 +674,17 @@ all_out_title,"The portal contains data on observations, indicators, management,
 all_title,All
 andMissing_title,and missing
 and_title,and
-apply_gamObservations_description,"<p>Generalized Additive Model (GAM) based on the number of observations of a species.</p>
+apply_gamObservations_description,"<p>Generalized Additive Model (GAM) based on the number of observations (left) or the number of occupied grid cells (right) of a species.</p>
 
 <p>This model is based on the <a href=""https://doi.org/10.5281/zenodo.3632749"" target=""_blank"">Occurrence cubes for non-native taxa in Belgium and Europe.</a></p>
 
-<p>The black dots represent the number of observations of the species per year. The trend line shows the GAM based on these observations. The color of each dot reflects the species' emergence status for a given year: <b style=""color: green;"">green</b> indicates the species is not emerging, <b style=""color: orange;"">orange</b> indicates possible emergence, <b style=""color: red;"">red</b> signifies that the species is emerging, and <b style=""color: grey;"">grey</b> means the model is inconclusive.<p>
+<p>The black dots represent the number of observations of the species (left) or the number of occupied grid cells (right) per year. The trend line shows the GAM based on these observations. The color of each dot reflects the species' emergence status for a given year: <b style=""color: green;"">green</b> indicates the species is not emerging, <b style=""color: orange;"">orange</b> indicates possible emergence, <b style=""color: red;"">red</b> signifies that the species is emerging, and <b style=""color: grey;"">grey</b> means the model is inconclusive.</p>
 
 <p>This model can be corrected based on observer bias<sup>1</sup> and can be specifically applied to protected Natura2000 areas<sup>2</sup>.</p>
 
 <p><i><sup>1</sup>The number of observations is corrected relative to the number of observations of the species' class (e.g., in the case of Cyperus eragrostis (<a href=""https://www.gbif.org/species/2715482"" target = ""_blank"">2715482</a>), observations of other Liliopsida (<a href=""https://www.gbif.org/species/196"" target = ""_blank"">196</a>) are taken into account)</i></br><i><sup>2</sup>Only observations whose 1x1km grid cell overlaps with a Natura2000 area are taken into account. Each observation is assigned a random grid cell based on the accuracy of the reported location. As a result, the GAM outcome for Natura2000 may give slightly different results after an update.</i>
 </p>For more information regarding the method used, please refer to the <a href=""https://trias-project.github.io/indicators/07_occurrence_indicators_modelling.html"" target = ""_blank"">TrIAS indicators documentation</a>."
-apply_gamObservations_title,Emergence status (GAM) - Modelled number of observations
+apply_gamObservations_title,Emergence status (GAM)
 apply_gamOccupancy_description,"<p>Generalized Additive Model (GAM) based on the area occupied by a species.</p>
 <p>This model is based on the <a href=""https://doi.org/10.5281/zenodo.3632749"" target=""_blank"">Occurrence cubes for non-native taxa in Belgium and Europe.</a></p>
 <p>The black dots represent the number of occupied grid cells of the species per year. The trend line shows the GAM based on the degree of occupation. The colors indicate the emergence status for a specific year. <b style=""color: green;"">Green</b> dots indicate that the species is not emerging, <b style=""color: orange;"">orange</b> that the species is possibly emerging, <b style=""color: red;"">red</b> that the species is emerging, and <b style=""color: grey;"">grey</b> that the model is inconclusive.</p>
@@ -786,6 +786,8 @@ examples_title,examples
 extinct_title,extinct
 failing_title,failing
 family_title,family
+faq_categories_title,Categories
+faq_description,"Find answers about portal functionalities, data downloads, exports, and related projects."
 faq_title,FAQ
 female_title,female
 first_observed_title,year of first observation
@@ -801,6 +803,7 @@ get_table_pathways_description,"This table displays the number of introduced spe
  <a href=""https://www.cbd.int/doc/c/9d85/3bc5/d640f059d03acd717602cd76/sbstta-22-inf-09-en.pdf"" target = ""_blank"">CBD categories</a>."
 get_table_pathways_title,Number of introduced species per introduction pathway
 gewest_title,region
+go_to_dashboard_title,Go to dashboard
 graph_title,Figure
 group_title,group
 habitat_title,habitat
@@ -808,6 +811,7 @@ habitats_title,Habitats
 hideGlobe_title,Hide globe
 icons_title,Icons
 images_title,Images
+inProtectedAreas_title,in protected areas
 includeMissing_title,include missing
 incomplete_out_title,Incomplete outputs
 indicator_introduction_year_description,"This graph displays a timeseries of the number of newly introduced alien species in Belgium. Dots represent the number of introduced alien species in a given year (if data are available) based on the date of first observation of the species indicated on the <a href=""https://www.gbif.org/dataset/6d9e952f-948c-4483-9807-575348147c7e"" target=""_blank""> GRIIS checklist</a>. The overall trend, fitted using a LOESS model, is highlighted in  <b style=""color:#356196ff;"">blue</b>, while the <b style=""color:#94a7baff;"">blue shaded area</b> represents the 95% confidence interval."
@@ -826,6 +830,10 @@ is_union_title,"The species is included in <a href= ""https://eur-lex.europa.eu/
 juvenile_title,juvenile
 key_title,Key
 kingdom_title,kingdom
+kpi_established_title,Established
+kpi_top_origin_title,Top origin
+kpi_top_pathway_title,Top pathway
+kpi_total_taxa_title,Taxa
 last_observed_title,year of last observation
 left_title,left
 legend_title,Legend
@@ -961,6 +969,7 @@ onbekend_title,unknown
 only_obs_title,"The portal contains data on observations, indicators, and (for Union list species) reporting."
 order_title,order
 origin_title,Origin
+other_db_description,Explore related dashboards on invasive alien species in Belgium.
 other_db_title,Other dashboards
 parameters_title,Parameters
 pathway_level1_title,Introduction pathway category
@@ -1044,6 +1053,7 @@ stowaway_ship_title,Hitchhikers on ships / boats (excluding ballast water and hu
 stowaway_title,TRANSPORT - stowaway
 stowaway_unknown_title,Stowaway (not specified)
 stowaway_vehicles_title,"Vehicles (car, train, ...)"
+subcategories_title,Subcategories
 succesvol_title,successful
 sum_title,number
 summarizeBy_title,summarize by

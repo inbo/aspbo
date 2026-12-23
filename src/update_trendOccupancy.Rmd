@@ -20,17 +20,22 @@ library(sf)
 library(readr)
 library(stringr)
 library(tidyr)
+library(zen4R)
 ```
 
 ```{r download zenodo files}
-t0_url <- "https://zenodo.org/api/records/7708520/files-archive"
+t0_url <- "10.5281/zenodo.793988"
 t0_files <- c("ias_belgium_t0_2016.geojson", 
               "ias_belgium_t0_2018.geojson", 
               "ias_belgium_t0_2020.geojson", 
               "ias_belgium_t0_2023.geojson")
-t1_url <- "https://zenodo.org/api/records/3060173/files-archive"
-t1_files <- c("T1_Belgium_Union_List_Species.shp")
+t1_url <- "10.5281/zenodo.3060172"
+t1_files <- c("T1_Belgium_Union_List_Species.shp", 
+              "T1_Belgium_Union_List_Species.shx", 
+              "T1_Belgium_Union_List_Species.prj",
+              "T1_Belgium_Union_List_Species.dbf")
 t2_url <- "" #Placeholder future t2 url. Also add 't2' to 'tx' & add a period for 't2'
+t2_files <- "" #Placeholder future t2 files
 
 tx <- c("t0", "t1")
 
@@ -40,12 +45,26 @@ for(x in tx){
   tx_files <- get(paste0(x, "_files"))
   exdir <- paste0(tempdir(), "/", x, "/")
   
-  download.file(url, destfile, mode = "wb")
-  unzip(destfile, exdir = exdir)
+  if(!dir.exists(exdir)){
+    dir.create(exdir)
+  }
+  
+  download_zenodo(
+    doi = url,
+    path = exdir,
+    logger = "INFO",
+    files = tx_files
+  )
+  
+  # Maintain only geojson & shp for loading
+  tx_files_redux_1 <- subset(tx_files, grepl(pattern = ".geojson", tx_files))
+  tx_files_redux_2 <- subset(tx_files, grepl(pattern = ".shp", tx_files))
+  
+  tx_files_redux <- c(tx_files_redux_1, tx_files_redux_2)
   
   tx_file <- data.frame()
   
-  for(f in tx_files){
+  for(f in tx_files_redux){
     temp <- sf::st_read(paste0(exdir, f))
     
     # Determine period
@@ -79,7 +98,7 @@ for(x in tx){
     }
     
     if("CellCode" %in% colnames(temp)){
-       temp <- temp %>% 
+      temp <- temp %>% 
         rename("Cellcode" = "CellCode")
     }
     
@@ -144,7 +163,7 @@ t0_cleaned <- t0_cleaned %>%
   as.data.frame() %>% 
   filter(Accepted != "N") %>% # Filter rejected squares
   select(species = Species, source, cell_code10 = Cellcode, period)
-  
+
 
 test_that("t0_species_not_keys should have length 0", {
   if (length(t0_species_not_keys) != 0) {

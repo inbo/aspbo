@@ -61,7 +61,8 @@ jobs:
             libharfbuzz-dev \
             libfribidi-dev \
             libfontconfig1-dev \
-            libuv1-dev
+            libuv1-dev \
+            libsecret-1-dev
 
       - name: install packages
         run: |

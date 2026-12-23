@@ -410,8 +410,8 @@ colnames(keys_new) <- paste0(colnames(keys_new), "_new")
 
 # Complete knowns, info in cube on checklist
 keys_completed <- keys_old %>%
-  full_join(keys_new, by = c("scientificName" = "scientificName_new")) %>% 
-  mutate(taxonKey = coalesce(taxonKey, taxonKey_new),
+  full_join(keys_new, by = c("taxonKey" = "taxonKey_new")) %>% 
+  mutate(scientificName = coalesce(scientificName, scientificName_new),
          rank = coalesce(rank, rank_new),
          taxonomicStatus = coalesce(taxonomicStatus, taxonomicStatus_new),
          classKey = coalesce(classKey, classKey_new),
@@ -489,6 +489,30 @@ keys_completed <- keys_completed %>%
                               TRUE ~ taxonKey)) %>% 
   filter(!(scientificName %in% keys_missing_taxonkey$scientificName & is.na(taxonKey)),
          !(taxonKey %in% keys_missing_name$taxonKey & is.na(scientificName))) %>% 
+  distinct(taxonKey, scientificName, .keep_all = TRUE)
+
+dup_taxonKeys <- keys_completed |> 
+  group_by(taxonKey) |> 
+  summarise(n = n_distinct(scientificName),
+            scientificName = paste(scientificName, collapse = "; ")) |> 
+  filter(n > 1)
+
+dup_taxonKeys_renamed <- data_frame() |> 
+  mutate(taxonKey = NA_integer_,
+         scientificName = NA_character_)
+
+for(t in dup_taxonKeys$taxonKey){
+  scientificName <- rgbif::name_usage(key = t)$data$canonicalName
+  
+  dup_taxonKeys_renamed <- dup_taxonKeys_renamed |> 
+    add_row(taxonKey = t,
+            scientificName = scientificName)
+}
+
+keys_completed <- keys_completed |> 
+  left_join(dup_taxonKeys_renamed, by = "taxonKey") |> 
+  mutate(scientificName = coalesce(scientificName.y, scientificName.x)) |> 
+  select(-scientificName.y, -scientificName.x) |> 
   distinct(taxonKey, scientificName, .keep_all = TRUE)
 
 write_delim(keys_completed, keys_path, ",", quote = "needed")
