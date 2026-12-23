@@ -13,6 +13,7 @@ library(tidyverse)
 ```{r functies}
 source("./HTML_pages/Render_single_HTML.R")
 source("./src/Processing/assign_dutch_article.R")
+source("./src/helper_functions/url_exists.R")
 ```
 
 ```{r read template}
@@ -40,6 +41,7 @@ if(!"gbifkey" %in% colnames(faunabeheer_species)){
 }
 
 faunabeheer_species <- faunabeheer_species %>% 
+  mutate(`species name` = gsub(" ", "%20", `species name`)) |> 
   mutate(faunabeheer_link1 = paste0("https://faunabeheer.inbo.be/app/01_faunabeheer/?specie=",`species name` ,"&gbifkey=",gbifkey),
          faunabeheer_link2 = paste0("https://faunabeheer.inbo.be/app/01_faunabeheer/#", gbifkey))
 
@@ -47,8 +49,8 @@ faunabeheer_species <- faunabeheer_species %>%
 # This code anticipates changes in the faunabeheer links, where the first link is the one with the species name and the second link is the one with the gbifkey.
 faunabeheer_species <- faunabeheer_species %>% 
   mutate(faunabeheer_link = case_when(
-    RCurl::url.exists(faunabeheer_link1) ~ faunabeheer_link1,
-    RCurl::url.exists(faunabeheer_link2) ~ faunabeheer_link2,
+    url_exists(faunabeheer_link1) ~ faunabeheer_link1,
+    url_exists(faunabeheer_link2) ~ faunabeheer_link2,
     TRUE ~ NA_character_)) %>% 
   select(gbifkey, faunabeheer_link)
 ```
