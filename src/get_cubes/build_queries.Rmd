@@ -123,6 +123,13 @@ ranks <- unique(griis_checklist$rank)
 ranks <- ranks[!ranks %in% c("FORM", "SUBSPECIES", "VARIETY")]
 ranks <- c(ranks, "SUBSPECIES_FORM_VARIETY")
 
+interim_dir <- "data/interim/cube_queries/"
+
+if(!dir.exists(interim_dir)){
+  print(paste("'", interim_dir, "' doesn't exist => creating"))
+  dir.create(interim_dir)
+}
+
 # loop over ranks
 for(rank in ranks){
   
@@ -161,7 +168,7 @@ for(rank in ranks){
   query <- gsub(pattern = "year", replacement = "\"year\"", query)
   
   # export query
-  writeLines(query, paste0("data/interim/cube_queries/griis_belgium_", tolower(rank), "_query.txt"))
+  writeLines(query, paste0(interim_dir, "griis_belgium_", tolower(rank), "_query.txt"))
 }
 ```
 
