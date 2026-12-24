@@ -9,7 +9,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3937851,SPECIES,ACCEPTED,Plantae,NA,Abutilon lepidum
 3937556,SPECIES,ACCEPTED,Plantae,NA,Abutilon malvifolium
 3937065,SPECIES,ACCEPTED,Plantae,NA,Abutilon nobile
-1146023,SPECIES,ACCEPTED,Plantae,NA,Abutilon oxycarpum
+1146023,SPECIES,ACCEPTED,Plantae,NA,Aegosoma scabricorne
 7279119,SPECIES,ACCEPTED,Plantae,NA,Abutilon oxycarpum
 3935859,SPECIES,ACCEPTED,Plantae,NA,Abutilon sonneratianum
 3152614,SPECIES,ACCEPTED,Plantae,3152614: Abutilon theophrasti Medik.,Abutilon theophrasti
@@ -58,14 +58,13 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3120284,SPECIES,ACCEPTED,Plantae,3120284: Achillea filipendulina Lam.,Achillea filipendulina
 3120024,SPECIES,ACCEPTED,Plantae,3120024: Achillea nobilis L.,Achillea nobilis
 7222196,NA,NA,NA,NA,Achillea salicifolia
-5844449,SPECIES,ACCEPTED,Animalia,NA,Aquila fasciata
 3120066,SPECIES,ACCEPTED,Plantae,NA,Achillea setacea
 4142335,NA,NA,NA,NA,Achnatherum bromoides
 4142326,SPECIES,ACCEPTED,Plantae,4142326: Achnatherum calamagrostis (L.) P.Beauv.,Achnatherum calamagrostis
 4287131,SPECIES,ACCEPTED,Animalia,"4287131: Acipenser baerii Brandt, 1869",Acipenser baerii
 2402129,SPECIES,ACCEPTED,Animalia,"2402129: Acipenser gueldenstaedtii Brandt & Ratzeburg, 1833",Acipenser gueldenstaedtii
 2402168,SPECIES,ACCEPTED,Animalia,"2402168: Acipenser ruthenus Linnaeus, 1758",Acipenser ruthenus
-2176168,NA,NA,NA,NA,Phidippus
+2457825,NA,NA,NA,NA,Thamnophis
 3092125,GENUS,DOUBTFUL,Plantae,NA,Acmella NA
 7764312,NA,NA,NA,NA,Acmella
 7576335,SPECIES,DOUBTFUL,Plantae,NA,Acmella oleracea
@@ -98,11 +97,11 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5289793,NA,NA,NA,NA,Aegilops triuncialis
 5289791,NA,NA,NA,NA,Aegilops ventricosa
 4562566,VARIETY,ACCEPTED,Plantae,NA,Aegopinella nitens
-7444957,NA,NA,NA,NA,Podarcis liolepis
+5221394,NA,NA,NA,NA,Hemidactylus
 5229165,SPECIES,ACCEPTED,Animalia,NA,Aegypius monachus
 4136390,NA,NA,NA,NA,Aeluropus littoralis
 2949235,NA,NA,NA,NA,Aeschynomene americana
-4128792,NA,NA,NA,NA,Aeschynomene indica
+4128792,NA,NA,NA,NA,Aristida congesta
 3189824,SPECIES,ACCEPTED,Plantae,NA,Aesculus flava
 3189815,SPECIES,ACCEPTED,Plantae,3189815: Aesculus hippocastanum L.,Aesculus hippocastanum
 8566446,SPECIES,ACCEPTED,Plantae,NA,Aesculus indica
@@ -143,7 +142,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3027791,SPECIES,ACCEPTED,Plantae,8067405: Alchemilla acutiloba var. micans (Buser) B.Bock | 3027791: Alchemilla micans Buser,Alchemilla micans
 3028528,SPECIES,ACCEPTED,Plantae,3028528: Alchemilla mollis (Buser) Rothm.,Alchemilla mollis
 3028586,SPECIES,ACCEPTED,Plantae,NA,Alchemilla tytthantha
-7670473,NA,NA,NA,NA,Aldrovanda vesiculosa
+7670473,NA,NA,NA,NA,Batrachochytrium salamandrivorans
 2474045,SPECIES,ACCEPTED,Animalia,NA,Alectoris barbara
 2474029,SPECIES,ACCEPTED,Animalia,"2474029: Alectoris chukar (J.E.Gray, 1830)",Alectoris chukar
 2474055,SPECIES,ACCEPTED,Animalia,"2474055: Alectoris graeca (Meisner, 1804)",Alectoris graeca
@@ -181,9 +180,10 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2876571,SPECIES,ACCEPTED,Plantae,2876571: Alnus pubescens Tausch,Alnus pubescens
 4097656,SPECIES,ACCEPTED,Plantae,4097656: Alnus spaethii Callier,Alnus spaethii
 7331548,SPECIES,ACCEPTED,Plantae,3724078: Alonsoa intermedia Lodd.,Alonsoa linearis
-8155634,NA,NA,NA,NA,Watersipora subatra
+4107552,NA,NA,NA,NA,Alopecurus magellanicus
 2498252,SPECIES,ACCEPTED,Animalia,"2498252: Alopochen aegyptiaca (Linnaeus, 1766) | 2498253: Alopochen aegyptiacus (Linnaeus, 1766)",Alopochen aegyptiaca
 7606014,SPECIES,ACCEPTED,Animalia,NA,Alternanthera angustifolia
+2965226,NA,NA,NA,NA,Medicago monantha
 7655198,NA,NA,NA,NA,Alternanthera denticulata
 8160803,SPECIES,ACCEPTED,Plantae,NA,Alternanthera ficoidea
 3084922,NA,NA,NA,NA,Alternanthera paronychioides
@@ -194,7 +194,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3045006,SPECIES,ACCEPTED,Animalia,NA,Alyssum hirsutum
 3044912,SPECIES,ACCEPTED,Plantae,3044912: Alyssum montanum L.,Alyssum montanum
 3045042,SPECIES,ACCEPTED,Plantae,3045042: Alyssum simplex Rudolphi,Alyssum simplex
-2965405,NA,NA,NA,NA,Alyssum strigosum
+2965405,NA,NA,NA,NA,Medicago intertexta
 3045082,NA,NA,NA,NA,Alyssum turkestanicum
 2493698,SPECIES,ACCEPTED,Animalia,"2493698: Amandava amandava (Linnaeus, 1758)",Amandava amandava
 2493697,SPECIES,ACCEPTED,Animalia,NA,Amandava subflava
@@ -219,7 +219,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5548724,NA,NA,NA,NA,Amaranthus macrocarpus
 7323810,SPECIES,ACCEPTED,Plantae,7323810: Amaranthus mitchellii Benth.,Amaranthus mitchellii
 5384332,SPECIES,ACCEPTED,Plantae,NA,Amaranthus muricatus
-3083921,SPECIES,DOUBTFUL,Plantae,NA,Chenopodium pratericola
+2498109,NA,NA,NA,NA,Anas laysanensis
 5384393,SPECIES,ACCEPTED,Plantae,5384393: Amaranthus palmeri S.Watson,Amaranthus palmeri
 5384342,NA,NA,NA,NA,Amaranthus polygonoides
 5384359,SPECIES,ACCEPTED,Plantae,NA,Amaranthus powellii
@@ -291,7 +291,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2498107,SPECIES,ACCEPTED,Animalia,"9235549: Sibirionetta formosa (Georgi, 1775) | 2498107: Anas formosa Georgi, 1775",Anas formosa
 2498104,SPECIES,ACCEPTED,Animalia,NA,Anas gibberifrons
 2498071,SPECIES,ACCEPTED,Animalia,"9496048: Spatula hottentota (Eyton, 1838)",Anas hottentota
-2161467,NA,NA,NA,NA,Cerbalus
 2498108,SPECIES,ACCEPTED,Animalia,"2498108: Anas luzonica Fraser, 1839",Anas luzonica
 9450106,SPECIES,ACCEPTED,Animalia,"9450106: Anas poecilorhyncha J.R.Forster, 1781",Anas poecilorhyncha
 2498131,SPECIES,ACCEPTED,Animalia,"9583342: Spatula puna (Tschudi, 1844)",Anas puna
@@ -332,8 +331,8 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 8241853,SPECIES,ACCEPTED,Plantae,"8241853: Anisocampium niponicum (Mett.) Yea C.Liu, W.L.Chiou & M.Kato",Anisocampium niponicum
 9085904,NA,NA,NA,NA,Anisorhynchodemus signata
 3152493,SPECIES,ACCEPTED,Plantae,3152493: Anoda cristata (L.) Schltdl.,Anoda cristata
-9803191,NA,NA,NA,NA,Pelusios castaneus
-8782549,VARIETY,SYNONYM,Plantae,NA,Anolis
+2223840,NA,NA,NA,NA,Penaeus aztecus
+8782549,VARIETY,SYNONYM,Plantae,NA,Anolis NA
 4287413,NA,NA,NA,NA,Anolis sagrei
 1650106,SPECIES,ACCEPTED,Animalia,"1650106: Anopheles pharoensis Theobald, 1901",Anopheles pharoensis
 7987143,SUBSPECIES,ACCEPTED,Plantae,NA,Anoplophora chinensis
@@ -344,7 +343,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2498026,SPECIES,ACCEPTED,Animalia,NA,Anser erythropus
 2498035,SPECIES,ACCEPTED,Animalia,"2498035: Anser indicus (Latham, 1790)",Anser indicus
 2498161,SPECIES,ACCEPTED,Animalia,NA,Anser rossii
-1890776,NA,NA,NA,NA,Pyrausta virginalis
+2956979,NA,NA,NA,NA,Senna planitiicola
 3102823,SPECIES,ACCEPTED,Plantae,3102823: Anthemis ruthenica M.Bieb.,Anthemis ruthenica
 5123474,SPECIES,ACCEPTED,Animalia,NA,Anthophila nemorana
 4134265,SPECIES,ACCEPTED,Plantae,NA,Anthosachne scabra
@@ -357,9 +356,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2474936,SPECIES,ACCEPTED,Animalia,"5789355: Grus virgo (Linnaeus, 1758)",Anthropoides virgo
 5352425,VARIETY,SYNONYM,Plantae,NA,Anthyllis vulneraria
 5352372,SPECIES,ACCEPTED,Plantae,NA,Anthyllis vulneraria
-7581174,SPECIES,ACCEPTED,Plantae,NA,Eucheilota menoni
 3172001,SPECIES,ACCEPTED,Plantae,3172001: Antirrhinum majus L.,Antirrhinum majus
-7716948,NA,NA,NA,NA,Xanthium albinum
 2442664,GENUS,ACCEPTED,Animalia,NA,Apalone
 2442665,NA,NA,NA,NA,Apalone ferox
 5676903,SPECIES,ACCEPTED,Plantae,5676903: Apera intermedia Hack.,Apera intermedia
@@ -375,7 +372,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5228662,SPECIES,ACCEPTED,Animalia,NA,Apus affinis
 5228695,SPECIES,ACCEPTED,Animalia,NA,Apus pallidus
 2480506,SPECIES,ACCEPTED,Animalia,NA,Aquila chrysaetos
-2453882,NA,NA,NA,NA,Boaedon
+5844449,SPECIES,ACCEPTED,Animalia,NA,Aquila fasciata
 2480500,NA,NA,NA,NA,Aquila heliaca
 2480513,SPECIES,ACCEPTED,Animalia,NA,Aquila nipalensis
 2480514,SPECIES,ACCEPTED,Animalia,"2480514: Aquila rapax (Temminck, 1828)",Aquila rapax
@@ -396,16 +393,14 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3036958,SPECIES,ACCEPTED,Plantae,NA,Aralia racemosa
 2684984,SPECIES,ACCEPTED,Plantae,2684984: Araucaria araucana (Molina) K.Koch,Araucaria araucana
 3114986,SPECIES,ACCEPTED,Plantae,3114986: Arctotheca calendula (L.) Levyns,Arctotheca calendula
-5666,NA,NA,NA,NA,Gekkonidae
 6363863,SPECIES,ACCEPTED,Plantae,NA,Arenaria montana
 2888485,SPECIES,ACCEPTED,Plantae,2888485: Argemone mexicana L.,Argemone mexicana
-5223725,NA,NA,NA,NA,Heterodon nasicus
+7652364,NA,NA,NA,NA,Nephila
 3104491,SPECIES,ACCEPTED,Plantae,3104491: Argyranthemum frutescens (L.) Sch.Bip.,Argyranthemum frutescens
 1830284,SPECIES,ACCEPTED,Animalia,NA,Argyresthia thuiella
 7540164,SPECIES,ACCEPTED,Animalia,"7540164: Arion vulgaris Moquin-Tandon, 1855",Arion vulgaris
 2866850,SPECIES,ACCEPTED,Plantae,NA,Arisaema dracontium
 2706277,SPECIES,ACCEPTED,Plantae,8389851: Aristida coerulescens Desf.,Aristida adscensionis
-1890065,SPECIES,ACCEPTED,Animalia,NA,Musotima nitidalis
 4126800,SPECIES,SYNONYM,Plantae,NA,Aristida hordeacea
 6431764,NA,NA,NA,NA,Aristida longespica
 2873991,SPECIES,ACCEPTED,Plantae,2873991: Aristolochia clematitis L.,Aristolochia clematitis
@@ -423,7 +418,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5363613,SPECIES,ACCEPTED,Plantae,NA,Aronia prunifolia
 2150089,SPECIES,ACCEPTED,Animalia,"2150089: Artema atlanta Walckenaer, 1837",Artema atlanta
 8042568,SPECIES,ACCEPTED,Plantae,8042568: Artemisia abrotanum L.,Artemisia abrotanum
-3667406,NA,NA,NA,NA,Artemisia afra
+3667406,NA,NA,NA,NA,Oenothera curtiflora
 3121088,SPECIES,ACCEPTED,Plantae,NA,Artemisia alba
 8373355,SPECIES,ACCEPTED,Plantae,8373355: Artemisia annua L.,Artemisia annua
 3121668,SPECIES,ACCEPTED,Plantae,NA,Artemisia austriaca
@@ -470,7 +465,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5342618,NA,NA,NA,NA,Astragalus onobrychis
 5345430,SUBSPECIES,ACCEPTED,Plantae,NA,Astragalus oxyglottis
 5345210,NA,NA,NA,NA,Astragalus stella
-5290167,SPECIES,ACCEPTED,Plantae,NA,Phyllostachys aurea
 3034915,SPECIES,ACCEPTED,Plantae,3034915: Astrantia major L.,Astrantia major
 3114343,NA,NA,NA,NA,Athanasia trifurcata
 3083659,NA,NA,NA,NA,Atriplex eardleyae
@@ -539,10 +533,8 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5383909,SPECIES,ACCEPTED,Plantae,5383909: Bassia hyssopifolia (Pall.) Kuntze,Bassia hyssopifolia
 5568188,SPECIES,ACCEPTED,Plantae,5568188: Bassia laniflora (S.G.Gmel.) A.J.Scott,Bassia laniflora
 5383936,SPECIES,ACCEPTED,Plantae,NA,Bassia scoparia
-2965226,NA,NA,NA,NA,Bathilda ruficauda
 1133603,SPECIES,ACCEPTED,Animalia,NA,Batocera lineolata
 2627503,NA,NA,NA,NA,Batrachochytrium dendrobatidis
-4107552,NA,NA,NA,NA,Alopecurus magellanicus
 5290059,SPECIES,ACCEPTED,Plantae,5290059: Beckmannia syzigachne (Steud.) Fernald,Beckmannia syzigachne
 2874718,NA,NA,NA,NA,Begonia semperflorens
 5414976,SPECIES,ACCEPTED,Plantae,NA,Bellardia trixago
@@ -582,8 +574,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4033335,SPECIES,ACCEPTED,Plantae,4033335: Bistorta affinis (D.Don) Greene,Bistorta affinis
 7291264,SPECIES,ACCEPTED,Plantae,7291264: Bistorta amplexicaulis (D.Don) Greene | 4036951: Persicaria amplexicaulis (D.Don) Ronse Decr.,Bistorta amplexicaulis
 2952882,SPECIES,ACCEPTED,Plantae,NA,Bituminaria bituminosa
-2481134,NA,NA,NA,NA,Larus delawarensis
-7738621,NA,NA,NA,NA,Dinebra divaricatissima
 2473221,SUBSPECIES,ACCEPTED,Plantae,NA,Blanus
 1995681,SPECIES,ACCEPTED,Animalia,NA,Blaptica dubia
 1852831,SPECIES,ACCEPTED,Animalia,NA,Blastobasis adustella
@@ -594,11 +584,10 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5568899,SPECIES,ACCEPTED,Plantae,5383905: Monolepis nuttalliana (Roem. & Schult.) Greene,Blitum nuttallianum
 5383969,SPECIES,ACCEPTED,Plantae,3083844: Chenopodium foliosum (Moench) Asch. | 5383969: Blitum virgatum L. | 8245372: Chenopodium virgatum (L.) Ambrosi,Blitum virgatum
 5646410,SPECIES,ACCEPTED,Plantae,NA,Blumenbachia hieronymi
-2475419,NA,NA,NA,NA,Merops persicus
+5666,NA,NA,NA,NA,Gekkonidae
 2444141,NA,NA,NA,NA,Boa
 2464899,SPECIES,ACCEPTED,Plantae,NA,Boa constrictor
-2161911,NA,NA,NA,NA,Nolavia
-4487282,NA,NA,NA,NA,Fulvius anthocoroides
+2453882,NA,NA,NA,NA,Boaedon
 2320810,SPECIES,ACCEPTED,Animalia,NA,Boccardia proboscidea
 2320998,SPECIES,ACCEPTED,Animalia,NA,Boccardiella hamata
 2321001,NA,NA,NA,NA,Boccardiella ligerica
@@ -622,7 +611,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5290143,SPECIES,ACCEPTED,Plantae,5290143: Brachypodium distachyon (L.) P.Beauv.,Brachypodium distachyon
 5290144,SPECIES,ACCEPTED,Plantae,5290144: Brachypodium phoenicoides (L.) Roem. & Schult.,Brachypodium phoenicoides
 3144603,SPECIES,ACCEPTED,Plantae,NA,Brachyscome iberidifolia
-2928153,SPECIES,ACCEPTED,Animalia,NA,Phacelia purshii
 4812260,SPECIES,ACCEPTED,Animalia,NA,Branchiodrilus hortensis
 2308574,SPECIES,ACCEPTED,Animalia,"2308574: Branchiura sowerbyi Beddard, 1892",Branchiura sowerbyi
 5232437,SPECIES,ACCEPTED,Animalia,"5232437: Branta canadensis (Linnaeus, 1758) | 5232443: Branta canadensis parvipes (Cassin, 1852) | 7191098: Branta canadensis canadensis",Branta canadensis
@@ -647,7 +635,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2703682,SPECIES,ACCEPTED,Plantae,NA,Bromus briziformis
 2703712,SPECIES,ACCEPTED,Plantae,NA,Bromus carinatus
 2703723,SPECIES,ACCEPTED,Plantae,2703723: Bromus catharticus Vahl | 2703727: Ceratochloa cathartica (Vahl) Herter | 2703724: Ceratochloa unioloides (Willd.) P.Beauv.,Bromus catharticus
-2498325,NA,NA,NA,NA,Bucephala islandica
+2703704,NA,NA,NA,NA,Bromus danthoniae
 2703760,SPECIES,ACCEPTED,Plantae,2703760: Bromus diandrus Roth | 8190105: Bromus diandrus subsp. diandrus | 2703761: Anisantha diandra (Roth) Tutin ex Tzvelev,Bromus diandrus
 4124881,SPECIES,ACCEPTED,Plantae,NA,Bromus ferronii
 4131042,SPECIES,ACCEPTED,Plantae,NA,Bromus hordeaceus
@@ -680,7 +668,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1751299,SPECIES,ACCEPTED,Animalia,NA,Bucculatrix ainsliella
 4535888,SPECIES,ACCEPTED,Animalia,NA,Bucculatrix chrysanthemella
 2498329,SPECIES,ACCEPTED,Animalia,"2498329: Bucephala albeola (Linnaeus, 1758)",Bucephala albeola
-2284443,NA,NA,NA,NA,Mastophorus
+2498325,NA,NA,NA,NA,Bucephala islandica
 2020779,SPECIES,ACCEPTED,Animalia,NA,Buchananiella continua
 2476041,SPECIES,ACCEPTED,Animalia,"2476041: Bucorvus leadbeateri (Vigors, 1825)",Bucorvus leadbeateri
 4055853,SPECIES,ACCEPTED,Plantae,NA,Buddleja albiflora
@@ -742,6 +730,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1047343,SPECIES,ACCEPTED,Animalia,NA,Callosobruchus maculatus
 2882482,SPECIES,ACCEPTED,Plantae,NA,Calluna vulgaris
 5406261,SPECIES,ACCEPTED,Plantae,NA,Calocephalus brownii
+5377678,NA,NA,NA,NA,Erucaria hispanica
 2466496,GENUS,ACCEPTED,Animalia,NA,Calotes
 3098186,SPECIES,ACCEPTED,Plantae,3098186: Calotis cuneifolia R.Br.,Calotis cuneifolia
 3098176,SPECIES,ACCEPTED,Plantae,3098176: Calotis hispidula (F.Muell.) F.Muell.,Calotis hispidula
@@ -786,7 +775,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4470640,SPECIES,ACCEPTED,Animalia,NA,Carabus rutilans
 8991514,SPECIES,ACCEPTED,Plantae,NA,Caracara plancus
 2480989,SPECIES,ACCEPTED,Animalia,NA,Caracara plancus
-3170878,SPECIES,ACCEPTED,Animalia,NA,Caracara plancus
+3170878,SPECIES,ACCEPTED,Animalia,NA,Scrophularia lanceolata
 2943190,SPECIES,ACCEPTED,Plantae,NA,Caragana arborescens
 3967193,SPECIES,ACCEPTED,Plantae,NA,Caragana halodendron
 4286942,SPECIES,ACCEPTED,Animalia,"7193629: Carassius auratus auratus | 4286942: Carassius auratus (Linnaeus, 1758)",Carassius auratus
@@ -829,6 +818,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5375285,SUBSPECIES,ACCEPTED,Plantae,NA,Carrichtera annua
 3138230,SPECIES,ACCEPTED,Plantae,3138230: Carthamus lanatus L.,Carthamus lanatus
 3138327,SPECIES,ACCEPTED,Plantae,3138327: Carthamus tinctorius L.,Carthamus tinctorius
+9067615,NA,NA,NA,NA,Mentzelia albicaulis
 7308640,SPECIES,ACCEPTED,Plantae,7308640: Caryopteris incana (Thunb. ex Houtt.) Miq.,Caryopteris incana
 5333294,SPECIES,ACCEPTED,Plantae,5333294: Castanea sativa Mill. | 5333296: Castanea vulgaris Lam.,Castanea sativa
 2439838,SPECIES,ACCEPTED,Animalia,"2439838: Castor canadensis Kuhl, 1820",Castor canadensis
@@ -859,7 +849,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 6068804,SPECIES,ACCEPTED,Plantae,NA,Cenchrus petiolaris
 5828232,SPECIES,ACCEPTED,Plantae,NA,Cenchrus setaceus
 5289726,NA,NA,NA,NA,Cenchrus spinifex
-5376481,NA,NA,NA,NA,Lepidium schinzii
+2705875,NA,NA,NA,NA,Urochloa ramosa
 4207403,SPECIES,ACCEPTED,Plantae,NA,Centaurea adami
 3128166,SPECIES,ACCEPTED,Plantae,3128166: Centaurea aspera L.,Centaurea aspera
 3127691,SPECIES,ACCEPTED,Plantae,3127691: Centaurea benedicta (L.) L.,Centaurea benedicta
@@ -895,7 +885,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2888797,SPECIES,ACCEPTED,Plantae,2888797: Cephalaria gigantea (Ledeb.) Bobrov,Cephalaria gigantea
 8355821,SPECIES,ACCEPTED,Plantae,8355821: Cephalaria syriaca (L.) Schrad.,Cephalaria syriaca
 2685265,SPECIES,ACCEPTED,Animalia,NA,Cephalotaxus fortunei
-2457825,NA,NA,NA,NA,Thamnophis
+5855054,NA,NA,NA,NA,Cephalothrix simula
 2481312,SPECIES,ACCEPTED,Animalia,NA,Cepphus grylle
 10172912,SPECIES,ACCEPTED,Plantae,7925372: Cerastium ×maureri Schulze,Cerastium arvense
 2515673,NA,NA,NA,NA,Cerastium dichotomum
@@ -905,6 +895,8 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 7380533,SPECIES,ACCEPTED,Animalia,NA,Ceratomegilla notata
 5356354,SPECIES,ACCEPTED,Plantae,NA,Ceratonia siliqua
 3082279,SPECIES,ACCEPTED,Plantae,NA,Ceratostigma plumbaginoides
+5204034,NA,NA,NA,NA,Cerbalus
+2161467,NA,NA,NA,NA,Cerbalus
 8060423,SPECIES,ACCEPTED,Plantae,8060423: Cercidiphyllum japonicum Siebold & Zucc.,Cercidiphyllum japonicum
 5353590,SPECIES,ACCEPTED,Plantae,5353590: Cercis siliquastrum L.,Cercis siliquastrum
 5232432,SPECIES,ACCEPTED,Animalia,"5232432: Cereopsis novaehollandiae Latham, 1802",Cereopsis novaehollandiae
@@ -932,7 +924,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5225137,NA,NA,NA,NA,Chalcides ocellatus
 2495840,SPECIES,ACCEPTED,Animalia,NA,Chalcophaps indica
 2683866,SPECIES,ACCEPTED,Plantae,2683866: Chamaecyparis lawsoniana (A.Murray bis) Parl.,Chamaecyparis lawsoniana
-2493740,NA,NA,NA,NA,Chamaecytisus elongatus
+2493740,NA,NA,NA,NA,Neochmia modesta
 5354530,SPECIES,ACCEPTED,Plantae,5354500: Cytisus hirsutus L.,Chamaecytisus hirsutus
 2449133,SPECIES,ACCEPTED,Animalia,"2449133: Chamaeleo calyptratus Duméril & Duméril, 1851",Chamaeleo calyptratus
 5391599,SPECIES,ACCEPTED,Plantae,3105279: Anthemis nobilis L. | 5391599: Chamaemelum nobile (L.) All.,Chamaemelum nobile
@@ -963,6 +955,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3083903,SPECIES,ACCEPTED,Plantae,NA,Chenopodium opulifolium
 3757660,SPECIES,DOUBTFUL,Plantae,NA,Chenopodium pelgrimsianum
 3757457,SPECIES,ACCEPTED,Plantae,NA,Chenopodium polygonoides
+3083921,SPECIES,DOUBTFUL,Plantae,NA,Chenopodium pratericola
 6035638,SPECIES,ACCEPTED,Plantae,NA,Chenopodium probstii
 3083935,SPECIES,ACCEPTED,Plantae,3083935: Chenopodium quinoa Willd.,Chenopodium quinoa
 3756650,SPECIES,ACCEPTED,Plantae,NA,Chenopodium reynieri
@@ -1071,7 +1064,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3040913,SPECIES,ACCEPTED,Plantae,3040913: Conringia orientalis (L.) Dumort.,Conringia orientalis
 3040928,SPECIES,ACCEPTED,Plantae,3040928: Conringia planisiliqua Fisch. & C.A.Mey.,Conringia planisiliqua
 7324396,SPECIES,ACCEPTED,Plantae,NA,Convolvulus clementii
-5632334,NA,NA,NA,NA,Trigonella hierosolymitana
+3679569,SPECIES,ACCEPTED,Plantae,NA,Convolvulus farinosus
 3678785,SPECIES,ACCEPTED,Plantae,NA,Convolvulus graminetinus
 7427650,SUBSPECIES,ACCEPTED,Plantae,NA,Convolvulus tricolor
 7323906,SUBSPECIES,ACCEPTED,Plantae,NA,Convolvulus tricolor
@@ -1108,7 +1101,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2704523,SPECIES,ACCEPTED,Plantae,2704523: Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.,Cortaderia selloana
 2482478,SPECIES,ACCEPTED,Animalia,"2482478: Corvus albicollis Latham, 1790",Corvus albicollis
 2482519,SPECIES,ACCEPTED,Animalia,"2482519: Corvus albus Statius Muller, 1776",Corvus albus
-9187223,SPECIES,ACCEPTED,Animalia,NA,Corvus cornix
+9187223,SPECIES,ACCEPTED,Animalia,NA,Pituophis melanoleucus
 2482515,SPECIES,ACCEPTED,Animalia,NA,Corvus cornix
 2482499,SPECIES,ACCEPTED,Animalia,"2482499: Corvus splendens Vieillot, 1817",Corvus splendens
 5530881,SPECIES,ACCEPTED,Plantae,5530881: Corydalis cava (L.) Schweigg. & Körte,Corydalis cava
@@ -1200,7 +1193,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2942291,SPECIES,ACCEPTED,Plantae,NA,Crotalaria medicaginea
 2444356,NA,NA,NA,NA,Crotalus atrox
 5336632,SPECIES,ACCEPTED,Plantae,NA,Crucianella angustifolia
-2882758,SPECIES,ACCEPTED,Plantae,NA,Gaultheria shallon
 6718178,SPECIES,ACCEPTED,Animalia,NA,Cryptachaea blattea
 4550810,SPECIES,ACCEPTED,Animalia,"2157642: Achaearanea veruculata (Urquhart, 1885)",Cryptachaea veruculata
 1873051,SPECIES,ACCEPTED,Animalia,NA,Cryptoblabes gnidiella
@@ -1254,7 +1246,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 7331861,SUBSPECIES,ACCEPTED,Plantae,NA,Cymbalaria muralis
 8200663,SPECIES,ACCEPTED,Plantae,NA,Cymbalaria muralis
 5559837,SPECIES,ACCEPTED,Plantae,5559837: Cymbalaria pallida (Ten.) Wettst.,Cymbalaria pallida
-2498109,NA,NA,NA,NA,Cymbalaria pubescens
 12254070,SPECIES,ACCEPTED,Plantae,NA,Cynanchica aristata
 3112364,SPECIES,ACCEPTED,Plantae,3112364: Cynara cardunculus L. | 4241131: Cynara cardunculus subsp. flavescens Wiklund,Cynara cardunculus
 3112361,SPECIES,ACCEPTED,Plantae,3112361: Cynara scolymus L.,Cynara scolymus
@@ -1376,6 +1367,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4315705,SPECIES,ACCEPTED,Animalia,"4315705: Dikerogammarus villosus (Sowinsky, 1894)",Dikerogammarus villosus
 5402340,SPECIES,ACCEPTED,Plantae,3093587: Osteospermum jucundum (E.Phillips) Norl.,Dimorphotheca jucunda
 5402363,SPECIES,ACCEPTED,Plantae,5402363: Dimorphotheca pluvialis (L.) Moench,Dimorphotheca pluvialis
+7738621,NA,NA,NA,NA,Dinebra divaricatissima
 2703240,SPECIES,ACCEPTED,Plantae,2703240: Dinebra retroflexa (Vahl) Panz.,Dinebra retroflexa
 3032980,SPECIES,ACCEPTED,Plantae,NA,Diospyros lotus
 7998563,SPECIES,ACCEPTED,Plantae,NA,Diplachne fusca
@@ -1393,7 +1385,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3101193,SPECIES,ACCEPTED,Plantae,3101193: Dittrichia graveolens (L.) Greuter,Dittrichia graveolens
 3101184,SPECIES,ACCEPTED,Plantae,3101184: Dittrichia viscosa (L.) Greuter,Dittrichia viscosa
 1548900,NA,NA,NA,NA,Dohrniphora cornuta
-1830822,NA,NA,NA,NA,Dolichophis caspius
+1830822,NA,NA,NA,NA,Prays oleae
 4416161,SPECIES,ACCEPTED,Animalia,NA,Dolichoplana striata
 2437619,SPECIES,ACCEPTED,Animalia,"2437619: Dolichotis patagonum (Zimmermann, 1780)",Dolichotis patagonum
 5729018,SPECIES,ACCEPTED,Animalia,NA,Donax serra
@@ -1403,7 +1395,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4230874,SPECIES,ACCEPTED,Plantae,NA,Doronicum willdenowii
 1031742,SPECIES,ACCEPTED,Animalia,"1031742: Dorypteryx domestica (Smithers, 1958)",Dorypteryx domestica
 4401285,SPECIES,ACCEPTED,Animalia,"4401285: Dorypteryx longipennis Smithers, 1991",Dorypteryx longipennis
-3151666,NA,NA,NA,NA,Symphyotrichum racemosum
+1031743,NA,NA,NA,NA,Dorypteryx pallida
 2113862,NA,NA,NA,NA,Dosima fascicularis
 2927222,SPECIES,ACCEPTED,Plantae,2927222: Dracocephalum moldavica L.,Dracocephalum moldavica
 2927220,SPECIES,ACCEPTED,Plantae,2927220: Dracocephalum parviflorum Nutt.,Dracocephalum parviflorum
@@ -1511,7 +1503,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5679692,SPECIES,ACCEPTED,Plantae,NA,Enteropogon acicularis
 2513609,SPECIES,ACCEPTED,Fungi,NA,Entyloma calendulae
 2513597,SPECIES,ACCEPTED,Animalia,NA,Entyloma dahliae
-5377678,NA,NA,NA,NA,Entyloma eschscholziae
 2513637,NA,NA,NA,NA,Entyloma eschscholziae
 2294275,SPECIES,ACCEPTED,Animalia,NA,Eobania vermiculata
 2479598,SPECIES,ACCEPTED,Animalia,NA,Eolophus roseicapilla
@@ -1546,7 +1537,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2705378,SPECIES,ACCEPTED,Plantae,2705378: Eragrostis curvula (Schrad.) Nees,Eragrostis curvula
 2705391,NA,NA,NA,NA,Eragrostis cylindriflora
 4113766,SPECIES,ACCEPTED,Plantae,NA,Eragrostis dielsii
-3088652,NA,NA,NA,NA,Eragrostis elongata
+3088652,NA,NA,NA,NA,Guizotia schimperi
 2705362,NA,NA,NA,NA,Eragrostis elongata
 4145671,NA,NA,NA,NA,Eragrostis lacunaria
 4139625,NA,NA,NA,NA,Eragrostis lacunaria
@@ -1559,6 +1550,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 8018483,SPECIES,ACCEPTED,Plantae,NA,Eragrostis neomexicana
 6402873,NA,NA,NA,NA,Eragrostis nigra
 4143702,SPECIES,ACCEPTED,Plantae,NA,Eragrostis obtusa
+4143386,NA,NA,NA,NA,Eragrostis papposa
 2705393,SPECIES,ACCEPTED,Plantae,NA,Eragrostis parviflora
 2705420,SPECIES,ACCEPTED,Plantae,2705420: Eragrostis pectinacea (Michx.) Nees,Eragrostis pectinacea
 2705400,SPECIES,ACCEPTED,Plantae,2705400: Eragrostis pilosa (L.) P.Beauv. | 7226830: Eragrostis pilosa subsp. pilosa,Eragrostis pilosa
@@ -1613,6 +1605,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3829143,SPECIES,ACCEPTED,Plantae,3829143: Erodium stephanianum Willd.,Erodium stephanianum
 7619206,SPECIES,ACCEPTED,Plantae,7619206: Erodium trifolium (Cav.) Cav.,Erodium trifolium
 5375920,SPECIES,ACCEPTED,Plantae,NA,Eruca vesicaria
+1803163,NA,NA,NA,NA,Utetheisa pulchella
 5375547,SPECIES,ACCEPTED,Plantae,5375547: Erucastrum gallicum (Willd.) O.E.Schulz,Erucastrum gallicum
 5375555,SPECIES,ACCEPTED,Plantae,5375555: Erucastrum nasturtiifolium (Poir.) O.E.Schulz,Erucastrum nasturtiifolium
 7318448,SPECIES,ACCEPTED,Plantae,7318448: Eryngium bourgatii Gouan,Eryngium bourgatii
@@ -1633,7 +1626,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2493660,SPECIES,ACCEPTED,Animalia,"2493660: Estrilda astrild (Linnaeus, 1758)",Estrilda astrild
 5221283,SPECIES,ACCEPTED,Animalia,NA,Eublepharis macularius
 1419894,SPECIES,ACCEPTED,Animalia,NA,Euborellia annulipes
-2459675,NA,NA,NA,NA,Iguana
+7581174,SPECIES,ACCEPTED,Plantae,NA,Eucheilota menoni
 7587923,NA,NA,NA,NA,Euchiton sphaericus
 3049314,SPECIES,ACCEPTED,Plantae,NA,Euclidium syriacum
 3814157,SPECIES,ACCEPTED,Plantae,NA,Eudianthe coeli-rosa
@@ -1641,7 +1634,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5229204,SPECIES,ACCEPTED,Animalia,"5229204: Eudocimus ruber (Linnaeus, 1758)",Eudocimus ruber
 1879691,NA,NA,NA,NA,Eudonia angustea
 1722140,SPECIES,ACCEPTED,Animalia,"1722140: Eumodicogryllus bordigalensis (Latreille, 1804)",Eumodicogryllus bordigalensis
-1429199,NA,NA,NA,NA,Leucorrhinia albifrons
+7340335,SPECIES,ACCEPTED,Animalia,NA,Euodice cantans
 5789082,SPECIES,ACCEPTED,Animalia,"5789082: Euodice malabarica (Linnaeus, 1758)",Euodice malabarica
 3169120,SPECIES,ACCEPTED,Plantae,3169120: Euonymus alatus (Thunb.) Siebold,Euonymus alatus
 3169137,SPECIES,ACCEPTED,Plantae,NA,Euonymus fortunei
@@ -1724,7 +1717,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4123394,NA,NA,NA,NA,Festuca guestfalica
 4121365,SPECIES,ACCEPTED,Plantae,NA,Festuca ligustica
 2702727,SPECIES,ACCEPTED,Plantae,NA,Festuca myuros
-5221394,NA,NA,NA,NA,Hemidactylus
+4113111,NA,NA,NA,NA,Festuca octoflora
 2704949,SPECIES,ACCEPTED,Plantae,NA,Festuca trachyphylla
 2704966,SPECIES,ACCEPTED,Plantae,NA,Festuca valesiaca
 2327735,SPECIES,ACCEPTED,Animalia,"2327735: Ficopomatus enigmaticus (Fauvel, 1923)",Ficopomatus enigmaticus
@@ -1749,6 +1742,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3172348,SPECIES,ACCEPTED,Plantae,3172348: Fraxinus pennsylvanica Marshall,Fraxinus pennsylvanica
 5300716,SPECIES,ACCEPTED,Plantae,5300716: Fritillaria imperialis L.,Fritillaria imperialis
 3935695,SPECIES,ACCEPTED,Plantae,NA,Fuertesimalva echinata
+4487282,NA,NA,NA,NA,Fulvius anthocoroides
 7481364,SPECIES,ACCEPTED,Plantae,NA,Fulvius subnitens
 7153712,SPECIES,ACCEPTED,Plantae,7153712: Fumaria bastardii Bor.,Fumaria bastardii
 9228111,SPECIES,ACCEPTED,Plantae,NA,Fumaria bastardii
@@ -1789,10 +1783,12 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5152536,SPECIES,ACCEPTED,Animalia,NA,Gastrodes abietum
 5290242,SPECIES,ACCEPTED,Plantae,5290242: Gaudinia fragilis (L.) P.Beauv.,Gaudinia fragilis
 2882753,SPECIES,ACCEPTED,Plantae,2882753: Gaultheria procumbens L.,Gaultheria procumbens
+2882758,SPECIES,ACCEPTED,Plantae,NA,Gaultheria shallon
 2481957,SPECIES,ACCEPTED,Animalia,NA,Gavia adamsii
 2481959,SPECIES,ACCEPTED,Animalia,NA,Gavia arctica
 2481962,SPECIES,ACCEPTED,Animalia,NA,Gavia immer
 2447367,NA,NA,NA,NA,Gekko gecko
+9245902,NA,NA,NA,NA,Mauremys
 2481263,SPECIES,ACCEPTED,Animalia,NA,Gelochelidon nilotica
 6366597,SPECIES,ACCEPTED,Plantae,6366597: Gentiana acaulis L.,Gentiana acaulis
 7270381,SPECIES,ACCEPTED,Plantae,7270381: Gentiana asclepiadea L.,Gentiana asclepiadea
@@ -1861,7 +1857,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 9228211,SPECIES,ACCEPTED,Animalia,"7190901: Graptemys pseudogeographica pseudogeographica | 9228211: Graptemys pseudogeographica (Gray, 1831) | 6157050: Graptemys pseudogeographica kohnii (Baur, 1890)",Graptemys pseudogeographica
 11107889,SPECIES,ACCEPTED,Animalia,NA,Graptostethus servus
 5281739,NA,NA,NA,NA,Grimmia elatior
-1428861,NA,NA,NA,NA,Grimmia elatior
+1428861,NA,NA,NA,NA,Trithemis kirbyi
 3146219,SPECIES,ACCEPTED,Plantae,3146219: Grindelia squarrosa (Pursh) Dunal,Grindelia squarrosa
 2474944,SPECIES,ACCEPTED,Animalia,"2474944: Grus japonensis (Statius Muller, 1776)",Grus japonensis
 2474942,SPECIES,ACCEPTED,Animalia,"9473367: Antigone vipio (Pallas, 1811)",Grus vipio
@@ -1870,12 +1866,13 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1713034,SPECIES,ACCEPTED,Animalia,"1713034: Gryllus bimaculatus De Geer, 1773",Gryllus bimaculatus
 8584304,SPECIES,ACCEPTED,Plantae,8584304: Guizotia abyssinica (L.fil.) Cass.,Guizotia abyssinica
 3088623,SPECIES,ACCEPTED,Plantae,NA,Guizotia scabra
+2454645,NA,NA,NA,NA,Python
 2984306,SPECIES,ACCEPTED,Plantae,NA,Gunnera tinctoria
 3113852,SPECIES,ACCEPTED,Plantae,3113852: Gutenbergia rueppellii Sch.Bip.,Gutenbergia rueppellii
 2489450,SPECIES,ACCEPTED,Animalia,"2489450: Gymnorhina tibicen (Latham, 1802)",Gymnorhina tibicen
 2516117,SPECIES,ACCEPTED,Fungi,NA,Gymnosporangium confusum
 2516137,SPECIES,ACCEPTED,Fungi,2516137: Gymnosporangium sabinae (Dicks.) G.Winter,Gymnosporangium sabinae
-7340335,SPECIES,ACCEPTED,Animalia,NA,Euodice cantans
+2444221,NA,NA,NA,NA,Sistrurus
 2480389,SPECIES,ACCEPTED,Animalia,NA,Gyps fulvus
 3732995,SPECIES,ACCEPTED,Animalia,NA,Gyps fulvus
 2480384,SPECIES,ACCEPTED,Animalia,NA,Gyps rueppellii
@@ -1959,6 +1956,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3593900,SPECIES,ACCEPTED,Plantae,3593900: Herniaria cinerea DC.,Herniaria cinerea
 3042291,SPECIES,ACCEPTED,Plantae,3042291: Hesperis matronalis L.,Hesperis matronalis
 3104078,NA,NA,NA,NA,Heteranthemis viscidehirta
+5223725,NA,NA,NA,NA,Heterodon nasicus
 2161710,SPECIES,ACCEPTED,Animalia,NA,Heteropoda venatoria
 3032646,SPECIES,DOUBTFUL,Plantae,3032646: Heuchera micrantha Douglas ex Lindl.,Heuchera micrantha
 3032653,SPECIES,ACCEPTED,Plantae,3032653: Heuchera sanguinea Engelm.,Heuchera sanguinea
@@ -2062,13 +2060,13 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 9267300,SPECIES,ACCEPTED,Animalia,NA,Ictalurus punctatus
 2077209,SPECIES,ACCEPTED,Animalia,NA,Idiopterus nephrelepidis
 5739357,SPECIES,ACCEPTED,Animalia,"5739357: Iduna rama (Sykes, 1832)",Iduna rama
-4113111,NA,NA,NA,NA,Festuca octoflora
+4553469,NA,NA,NA,NA,Leiobunum
+2459675,GENUS,ACCEPTED,Animalia,NA,Iguana NA
 2459658,SPECIES,ACCEPTED,Animalia,"2459658: Iguana iguana (Linnaeus, 1758)",Iguana iguana
 5930559,SPECIES,ACCEPTED,Plantae,NA,Ilex altaclerensis
 5414239,SPECIES,ACCEPTED,Plantae,5414239: Ilex crenata Thunb.,Ilex crenata
 5533814,SPECIES,ACCEPTED,Plantae,NA,Ilex meserveae
 5414248,SPECIES,ACCEPTED,Plantae,NA,Ilex opaca
-3679569,SPECIES,ACCEPTED,Plantae,NA,Convolvulus farinosus
 5414267,SPECIES,ACCEPTED,Plantae,NA,Ilex verticillata
 2891783,SPECIES,ACCEPTED,Plantae,2891783: Impatiens balfourii Hook.fil.,Impatiens balfourii
 2891774,SPECIES,ACCEPTED,Plantae,2891774: Impatiens capensis Meerb.,Impatiens capensis
@@ -2108,7 +2106,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1346919,SPECIES,ACCEPTED,Animalia,NA,Isodontia mexicana
 2873995,SPECIES,ACCEPTED,Plantae,NA,Isotrema macrophyllum
 5211975,SPECIES,ACCEPTED,Animalia,NA,Istiophorus albicans
-2444221,NA,NA,NA,NA,Sistrurus
+5402627,NA,NA,NA,NA,Iva annua
 8210972,SPECIES,ACCEPTED,Plantae,NA,Jacobaea albescens
 5388595,SPECIES,ACCEPTED,Plantae,5388595: Jacobaea maritima (L.) Pelser & Meijden | 3097222: Senecio cineraria DC. | 11153937: Jacobaea maritima subsp. maritima,Jacobaea maritima
 5341725,SPECIES,ACCEPTED,Plantae,NA,Jacquemontia tamnifolia
@@ -2134,6 +2132,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2701578,SPECIES,ACCEPTED,Plantae,2701578: Juncus foliosus Desf.,Juncus foliosus
 2701618,NA,NA,NA,NA,Juncus imbricatus
 7548011,SPECIES,ACCEPTED,Plantae,NA,Juncus microcephalus
+5618470,NA,NA,NA,NA,Lawrencia glomerata
 2701564,SPECIES,ACCEPTED,Plantae,NA,Juncus pallidus
 2701304,SPECIES,ACCEPTED,Plantae,NA,Juncus radula
 2701879,SPECIES,ACCEPTED,Plantae,2701879: Juncus striatus Schousb. ex E.Mey.,Juncus striatus
@@ -2188,7 +2187,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 7308043,SUBSPECIES,ACCEPTED,Plantae,NA,Lamium garganicum
 3892732,SPECIES,ACCEPTED,Plantae,3892732: Lamium orvala L.,Lamium orvala
 2888564,SPECIES,ACCEPTED,Plantae,7606812: Dicentra spectabilis (L.) Lem. | 2888564: Lamprocapnos spectabilis (L.) Fukuhara,Lamprocapnos spectabilis
-3000384,NA,NA,NA,NA,Pourthiaea beauverdiana
 9391215,NA,NA,NA,NA,Lampropeltis NA
 11041878,NA,NA,NA,NA,Lampropeltis NA
 9366139,NA,NA,NA,NA,Lampropeltis abnorma
@@ -2217,6 +2215,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2686157,SPECIES,ACCEPTED,Plantae,2686157: Larix kaempferi (Lamb.) Carrière,Larix kaempferi
 4938682,SPECIES,ACCEPTED,Plantae,NA,Larix marschlinsii
 2481125,SPECIES,ACCEPTED,Animalia,NA,Larosterna inca
+2481134,SPECIES,ACCEPTED,Animalia,NA,Larus delawarensis
 2481156,SPECIES,ACCEPTED,Animalia,NA,Larus glaucoides
 2481127,SPECIES,ACCEPTED,Animalia,NA,Larus hyperboreus
 7358948,SPECIES,ACCEPTED,Animalia,"7358948: Lasius neglectus Van Loon, Boomsma & Andrasfalvy, 1990",Lasius neglectus
@@ -2237,12 +2236,13 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2157944,NA,NA,NA,NA,Latrodectus geometricus
 2157928,SPECIES,ACCEPTED,Plantae,NA,Latrodectus hasselti
 2157942,NA,NA,NA,NA,Latrodectus hesperus
+2157949,NA,NA,NA,NA,Latrodectus mactans
 7763534,SPECIES,ACCEPTED,Animalia,NA,Lauritrioza alacris
 3034015,SPECIES,ACCEPTED,Plantae,3034015: Laurus nobilis L.,Laurus nobilis
 2927305,SPECIES,ACCEPTED,Plantae,2927305: Lavandula angustifolia Mill.,Lavandula angustifolia
 7307829,SPECIES,ACCEPTED,Plantae,7307829: Lavandula dentata L.,Lavandula dentata
 2927303,SPECIES,ACCEPTED,Plantae,2927303: Lavandula stoechas L.,Lavandula stoechas
-4553469,GENUS,ACCEPTED,Animalia,NA,Leiobunum
+2481703,NA,NA,NA,NA,Xenus cinereus
 4553482,SPECIES,ACCEPTED,Animalia,"4553482: Leiobunum blackwalli Meade, 1861",Leiobunum blackwalli
 4553472,SPECIES,ACCEPTED,Animalia,"4553472: Leiobunum rotundum (Latreille, 1798)",Leiobunum rotundum
 5231398,SPECIES,ACCEPTED,Animalia,"5231398: Leiothrix lutea (Scopoli, 1786)",Leiothrix lutea
@@ -2268,6 +2268,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5376692,SPECIES,ACCEPTED,Plantae,5376692: Lepidium latifolium L.,Lepidium latifolium
 5376816,SPECIES,ACCEPTED,Plantae,5376816: Lepidium perfoliatum L.,Lepidium perfoliatum
 5376565,SPECIES,ACCEPTED,Plantae,5376565: Lepidium sativum L.,Lepidium sativum
+5376481,NA,NA,NA,NA,Lepidium schinzii
 5376648,SPECIES,ACCEPTED,Plantae,5376648: Lepidium virginicum L.,Lepidium virginicum
 2442165,NA,NA,NA,NA,Lepidochelys kempii
 1829659,SPECIES,ACCEPTED,Animalia,NA,Lepidotarphius perornatella
@@ -2292,6 +2293,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4409643,SPECIES,ACCEPTED,Animalia,"4409643: Leuciscus idus (Linnaeus, 1758)",Leuciscus idus
 6065844,SPECIES,ACCEPTED,Animalia,NA,Leucophaeus atricilla
 5846430,SPECIES,ACCEPTED,Animalia,NA,Leucophaeus pipixcan
+1429199,NA,NA,NA,NA,Leucorrhinia albifrons
 5333354,SPECIES,ACCEPTED,Plantae,5333354: Leucothoe fontanesiana (Steud.) Sleumer,Leucothoe fontanesiana
 1420791,NA,NA,NA,NA,Leucothrips nigripennis
 10676000,SPECIES,ACCEPTED,Plantae,NA,Leuzea repens
@@ -2309,7 +2311,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 8418777,SPECIES,DOUBTFUL,Plantae,NA,Lilium hollandicum
 2753146,SPECIES,ACCEPTED,Plantae,2753146: Lilium martagon L.,Lilium martagon
 2295442,SPECIES,ACCEPTED,Animalia,NA,Limacus flavus
-2703704,NA,NA,NA,NA,Bromus danthoniae
+2925515,NA,NA,NA,NA,Verbena halei
 5334527,SPECIES,ACCEPTED,Plantae,5334527: Limnanthes douglasii R.Br.,Limnanthes douglasii
 5329643,SPECIES,ACCEPTED,Plantae,5329643: Limnobium laevigatum (Humb. & Bonpl. ex Willd.) Heine,Limnobium laevigatum
 2308541,SPECIES,ACCEPTED,Animalia,NA,Limnodrilus cervix
@@ -2482,16 +2484,17 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2498390,SPECIES,ACCEPTED,Animalia,"2498390: Marmaronetta angustirostris (Ménétries, 1832)",Marmaronetta angustirostris
 3905970,SPECIES,ACCEPTED,Plantae,NA,Marrubium peregrinum
 1886729,SPECIES,ACCEPTED,Animalia,NA,Maruca vitrata
-2465003,NA,NA,NA,NA,Mastophorus
+2700646,NA,NA,NA,NA,Juncus pallescens
+2284443,NA,NA,NA,NA,Mastophorus NA
+2465003,NA,NA,NA,NA,Mastophorus NA
 8370958,SPECIES,ACCEPTED,Plantae,NA,Matricaria chamomilla
 3103791,SPECIES,ACCEPTED,Plantae,3103791: Matricaria discoidea DC.,Matricaria discoidea
 8207952,SPECIES,DOUBTFUL,Plantae,8207952: Matthiola incana (L.) R.Br.,Matthiola incana
 7740944,SUBSPECIES,ACCEPTED,Plantae,NA,Matthiola longipetala
 5377395,SPECIES,ACCEPTED,Plantae,NA,Matthiola longipetala
 3096529,SPECIES,ACCEPTED,Plantae,7452956: Leucanthemum paludosum (Poir.) Bonnet & Barratte | 3096529: Mauranthemum paludosum (Poir.) Vogt & Oberpr.,Mauranthemum paludosum
-9245902,NA,NA,NA,NA,Mauremys
 2443339,VARIETY,SYNONYM,Plantae,NA,Mauremys NA
-5855054,NA,NA,NA,NA,Cephalothrix simula
+3188847,NA,NA,NA,NA,Mauremys reevesii
 3171302,SPECIES,ACCEPTED,Plantae,NA,Mazus miquelii
 3171304,SPECIES,ACCEPTED,Plantae,3171304: Mazus pumilus (Burm.fil.) Steenis,Mazus pumilus
 4485921,NA,NA,NA,NA,Mecidea lindbergi
@@ -2555,7 +2558,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2927174,SPECIES,ACCEPTED,Plantae,2927174: Mentha requienii Benth.,Mentha requienii
 7308335,VARIETY,SYNONYM,Plantae,NA,Mentha spicata
 3893979,SPECIES,ACCEPTED,Plantae,NA,Mentha wirtgeniana
-2465369,NA,NA,NA,NA,Python molurus
 5219380,SPECIES,ACCEPTED,Animalia,"5219380: Mephitis mephitis (Schreber, 1776)",Mephitis mephitis
 2287668,SPECIES,ACCEPTED,Animalia,NA,Mercenaria mercenaria
 5855746,SPECIES,ACCEPTED,Animalia,NA,Meretrix lyrata
@@ -2563,6 +2565,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5997154,SPECIES,ACCEPTED,Animalia,NA,Merionoeda hirsuta
 2138649,SPECIES,ACCEPTED,Animalia,NA,Mermessus denticulatus
 2138688,SPECIES,ACCEPTED,Animalia,NA,Mermessus trilobatus
+2475419,SPECIES,ACCEPTED,Animalia,NA,Merops persicus
 8185812,SPECIES,ACCEPTED,Plantae,NA,Mesembryanthemum cordifolium
 3084839,SPECIES,ACCEPTED,Plantae,3084839: Mesembryanthemum crystallinum L.,Mesembryanthemum crystallinum
 3084837,SPECIES,ACCEPTED,Plantae,3084837: Mesembryanthemum nodiflorum L.,Mesembryanthemum nodiflorum
@@ -2621,6 +2624,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2772094,SPECIES,ACCEPTED,Plantae,NA,Muscari botryoides
 2772082,SPECIES,ACCEPTED,Plantae,2772082: Muscari latifolium J.Kirk,Muscari latifolium
 2772020,SPECIES,ACCEPTED,Plantae,NA,Muscari neglectum
+1890065,SPECIES,ACCEPTED,Animalia,NA,Musotima nitidalis
 5218823,SPECIES,ACCEPTED,Animalia,"2433652: Neovison vison (Schreber, 1777)",Mustela vison
 7791733,SPECIES,ACCEPTED,Animalia,NA,Mya arenaria
 3047811,SPECIES,ACCEPTED,Plantae,3047811: Myagrum perfoliatum L.,Myagrum perfoliatum
@@ -2686,7 +2690,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5341498,SPECIES,ACCEPTED,Plantae,NA,Nepeta grandiflora
 5341497,SPECIES,ACCEPTED,Plantae,5341497: Nepeta racemosa Lam. | 5341500: Nepeta mussinii Spreng. ex Henckel,Nepeta racemosa
 5609603,SPECIES,ACCEPTED,Plantae,NA,Nepeta subsessilis
-7652364,NA,NA,NA,NA,Nephila NA
 7769968,SPECIES,ACCEPTED,Animalia,NA,Nephilingis cruentata
 1971998,SPECIES,ACCEPTED,Animalia,NA,Nepytia phantasmaria
 3169756,SPECIES,ACCEPTED,Plantae,NA,Nerium oleander
@@ -2705,7 +2708,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2928779,SPECIES,ACCEPTED,Plantae,2928779: Nicotiana forgetiana Hort.Sand. ex Hemsl.,Nicotiana forgetiana
 2928783,SPECIES,ACCEPTED,Plantae,2928783: Nicotiana glauca Graham,Nicotiana glauca
 2928759,SPECIES,DOUBTFUL,Plantae,2928759: Nicotiana langsdorffii Weinm.,Nicotiana langsdorffii
-2925515,NA,NA,NA,NA,Nicotiana longiflora
 2928775,SPECIES,ACCEPTED,Plantae,2928775: Nicotiana rustica L.,Nicotiana rustica
 3799170,SPECIES,ACCEPTED,Plantae,NA,Nicotiana sanderae
 2928767,SPECIES,ACCEPTED,Plantae,2928767: Nicotiana sylvestris Speg.,Nicotiana sylvestris
@@ -2716,7 +2718,8 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2497828,SUBSPECIES,ACCEPTED,Plantae,NA,Ninox boobook
 2497798,SPECIES,ACCEPTED,Animalia,NA,Ninox connivens
 3045473,SPECIES,ACCEPTED,Plantae,NA,Noccaea brachypetala
-2288859,NA,NA,NA,NA,Psiloteredo megotara
+2202786,NA,NA,NA,NA,Synarmadillo
+2161911,NA,NA,NA,NA,Nolavia NA
 2926042,SPECIES,ACCEPTED,Plantae,2926042: Nonea lutea (Desr.) DC.,Nonea lutea
 7294644,NA,NA,NA,NA,Nonea pulla
 2360504,SPECIES,ACCEPTED,Animalia,NA,Nonea rosea
@@ -2742,7 +2745,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1700335,SPECIES,ACCEPTED,Animalia,NA,Oedipoda germanica
 2495342,SPECIES,ACCEPTED,Plantae,NA,Oena capensis
 5371889,SPECIES,ACCEPTED,Plantae,5371889: Oenanthe pimpinelloides L.,Oenanthe pimpinelloides
-4143386,NA,NA,NA,NA,Eragrostis papposa
 3188889,SPECIES,ACCEPTED,Plantae,3188889: Oenothera angustissima R.R.Gates,Oenothera angustissima
 3188924,SPECIES,ACCEPTED,Plantae,3188924: Oenothera biennis L.,Oenothera biennis
 7322292,SPECIES,ACCEPTED,Plantae,7322292: Oenothera cambrica Rostanski,Oenothera cambrica
@@ -2787,7 +2789,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 8335191,SPECIES,ACCEPTED,Plantae,NA,Oloptum miliaceum
 9317568,SPECIES,ACCEPTED,Plantae,NA,Oloptum thomasii
 2926048,SPECIES,ACCEPTED,Plantae,2926048: Omphalodes verna Moench,Omphalodes verna
-2445496,NA,NA,NA,NA,Pachydactylus
 5204019,SPECIES,ACCEPTED,Animalia,"5204019: Oncorhynchus mykiss (Walbaum, 1792)",Oncorhynchus mykiss
 10852031,SPECIES,ACCEPTED,Plantae,NA,Oncosiphon pilulifer
 3118650,SPECIES,ACCEPTED,Plantae,3118650: Oncosiphon piluliferum (L.fil.) Källersjö,Oncosiphon piluliferum
@@ -2860,8 +2861,8 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4108297,NA,NA,NA,NA,Oxychloris scariosa
 2889358,SPECIES,ACCEPTED,Plantae,NA,Oxyria digyna
 2498305,SPECIES,ACCEPTED,Animalia,"2498305: Oxyura jamaicensis (Gmelin, 1789)",Oxyura jamaicensis
-2700646,NA,NA,NA,NA,Oxyura leucocephala
 5232469,SPECIES,ACCEPTED,Animalia,"5232469: Oxyura vittata (Philippi, 1860)",Oxyura vittata
+2445496,NA,NA,NA,NA,Pachydactylus NA
 10920460,NA,NA,NA,NA,Pachydactylus NA
 2984676,SPECIES,ACCEPTED,Plantae,2984676: Pachysandra terminalis Siebold & Zucc.,Pachysandra terminalis
 2226990,SPECIES,ACCEPTED,Animalia,"2226990: Pacifastacus leniusculus (Dana, 1852)",Pacifastacus leniusculus
@@ -2879,7 +2880,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2705144,SPECIES,ACCEPTED,Plantae,2705144: Panicum dichotomiflorum Michx. | 8357651: Panicum chloroticum Nees ex Trin.,Panicum dichotomiflorum
 2705098,SPECIES,ACCEPTED,Plantae,NA,Panicum hillmanii
 2705066,NA,NA,NA,NA,Panicum hirticaule
-5618470,SPECIES,ACCEPTED,Plantae,NA,Panicum hirticaule
 4116709,SPECIES,ACCEPTED,Plantae,NA,Panicum laevinode
 6449041,SUBSPECIES,ACCEPTED,Plantae,NA,Panicum miliaceum
 2705090,SPECIES,ACCEPTED,Plantae,2705090: Panicum miliaceum L. | 6449041: Panicum miliaceum subsp. miliaceum | 4134741: Panicum miliaceum subsp. ruderale (Kitag.) Tzvelev | 4134826: Panicum miliaceum subsp. agricola H.Scholz & Mikolá | 10920235: Panicum miliaceum subsp. ruderale (Kitag.) Tzelev,Panicum miliaceum
@@ -2950,6 +2950,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2426640,SPECIES,ACCEPTED,Animalia,"2426640: Pelophylax bedriagae (Camerano, 1882)",Pelophylax bedriagae
 2426658,SPECIES,ACCEPTED,Animalia,NA,Pelophylax perezi
 2426661,SPECIES,ACCEPTED,Animalia,"2426661: Pelophylax ridibundus (Pallas, 1771) | 2426662: Rana ridibunda Pallas, 1771",Pelophylax ridibundus
+9803191,NA,NA,NA,NA,Pelusios castaneus
 1102800,SPECIES,ACCEPTED,Animalia,NA,Penichroa fasciata
 8251158,SPECIES,ACCEPTED,Plantae,3171358: Penstemon digitalis Nutt. ex Sims,Penstemon digitalis
 2926130,SPECIES,ACCEPTED,Plantae,2926130: Pentaglottis sempervirens (L.) L.H.Bailey,Pentaglottis sempervirens
@@ -2985,6 +2986,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2928859,SPECIES,ACCEPTED,Plantae,NA,Petunia atkinsiana
 2928861,SPECIES,ACCEPTED,Plantae,2928861: Petunia integrifolia (Hook.) Schinz & Thell.,Petunia integrifolia
 2928238,SPECIES,ACCEPTED,Plantae,2928238: Phacelia campanularia A.Gray,Phacelia campanularia
+2928153,SPECIES,ACCEPTED,Animalia,NA,Phacelia purshii
 2928226,SPECIES,ACCEPTED,Plantae,2928226: Phacelia tanacetifolia Benth.,Phacelia tanacetifolia
 1007534,NA,NA,NA,NA,Phaeostachys spinifera
 2481875,NA,NA,NA,NA,Phalacrocorax auritus
@@ -3013,10 +3015,9 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 8012084,NA,NA,NA,NA,Pheidole bilimeki
 3728894,SPECIES,ACCEPTED,Plantae,3173272: Orobanche ramosa L. | 3728894: Phelipanche ramosa (L.) Pomel,Phelipanche ramosa
 2447418,NA,NA,NA,NA,Phelsuma NA
-9067615,NA,NA,NA,NA,Phelsuma NA
 10854225,NA,NA,NA,NA,Phelsuma NA
 4487660,NA,NA,NA,NA,Phelsuma NA
-1031743,NA,NA,NA,NA,Dorypteryx pallida
+2176168,NA,NA,NA,NA,Phidippus NA
 2986045,SPECIES,ACCEPTED,Plantae,2986045: Philadelphus coronarius L.,Philadelphus coronarius
 2986010,SPECIES,ACCEPTED,Plantae,NA,Philadelphus microphyllus
 2986022,SPECIES,ACCEPTED,Plantae,2986022: Philadelphus pubescens Loisel.,Philadelphus pubescens
@@ -3052,12 +3053,11 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5341112,SPECIES,ACCEPTED,Plantae,NA,Phyla nodiflora
 5381097,NA,NA,NA,NA,Phyllanthus tenellus
 5382780,SPECIES,ACCEPTED,Plantae,NA,Phyllanthus urinaria
-2956979,SPECIES,ACCEPTED,Plantae,NA,Phyllanthus urinaria
 1749580,SPECIES,ACCEPTED,Animalia,NA,Phyllocnistis citrella
 1749886,SPECIES,ACCEPTED,Animalia,"8741260: Macrosaccus robiniellus (Clemens, 1859) | 10423949: BOLD:AAC4327",Phyllonorycter robiniella
 2493060,SPECIES,ACCEPTED,Animalia,NA,Phylloscopus coronatus
 7341522,SPECIES,ACCEPTED,Animalia,NA,Phylloscopus humei
-2465626,NA,NA,NA,NA,Pogona
+5290167,SPECIES,ACCEPTED,Plantae,NA,Phyllostachys aurea
 5290161,SPECIES,ACCEPTED,Plantae,NA,Phyllostachys aureosulcata
 4114348,SPECIES,ACCEPTED,Plantae,NA,Phyllostachys sulphurea
 5290170,SPECIES,ACCEPTED,Plantae,5290170: Phyllostachys viridiglaucescens (Carrière) Rivière & C.Rivière,Phyllostachys viridiglaucescens
@@ -3143,21 +3143,20 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2171214,SPECIES,ACCEPTED,Animalia,NA,Plexippus paykulli
 2494066,SPECIES,ACCEPTED,Animalia,"2494066: Ploceus jacksoni Shelley, 1888",Ploceus jacksoni
 2494070,SPECIES,ACCEPTED,Animalia,"2494070: Ploceus melanocephalus (Linnaeus, 1758)",Ploceus melanocephalus
-2481703,SPECIES,ACCEPTED,Animalia,NA,Pluvialis dominica
 2480331,SPECIES,ACCEPTED,Animalia,NA,Pluvialis fulva
 2480762,SPECIES,ACCEPTED,Animalia,"2480762: Pluvianus aegyptius (Linnaeus, 1758)",Pluvianus aegyptius
 2704234,SPECIES,ACCEPTED,Plantae,NA,Poa alpina
 2704194,SPECIES,ACCEPTED,Plantae,2704194: Poa infirma Kunth,Poa infirma
 4114858,NA,NA,NA,NA,Poa persica
 4110879,NA,NA,NA,NA,Poa sieberiana
-2457378,NA,NA,NA,NA,Rhamphiophis
+7444957,NA,NA,NA,NA,Podarcis liolepis
 2469188,SPECIES,ACCEPTED,Animalia,"2469188: Podarcis muralis (Laurenti, 1768) | 7061790: Podarcis muralis muralis | 9084494: Podarcis muralis brongniardii (Daudin, 1802)",Podarcis muralis
 9185677,SPECIES,ACCEPTED,Animalia,"9185677: Podarcis siculus (Rafinesque-Schmaltz, 1810)",Podarcis siculus
 2482077,SPECIES,ACCEPTED,Animalia,NA,Podilymbus podiceps
 10948891,VARIETY,SYNONYM,Plantae,NA,Podolepis aristata
 3033839,SPECIES,ACCEPTED,Plantae,NA,Podophyllum peltatum
 2350050,SPECIES,ACCEPTED,Animalia,NA,Poecilia reticulata
-2441658,NA,NA,NA,NA,Testudo
+2465626,GENUS,ACCEPTED,Animalia,NA,Pogona NA
 2465649,NA,NA,NA,NA,Pogona henrylawsoni
 2465641,SPECIES,ACCEPTED,Plantae,NA,Pogona vitticeps
 2479955,SPECIES,ACCEPTED,Animalia,"2479955: Poicephalus cryptoxanthus (W.Peters, 1854)",Poicephalus cryptoxanthus
@@ -3206,7 +3205,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 6362904,SPECIES,ACCEPTED,Plantae,NA,Populus trichocarpa
 2211487,NA,NA,NA,NA,Porcellionides cingendus
 5739284,SPECIES,ACCEPTED,Plantae,NA,Porphyrio poliocephalus
-2157949,NA,NA,NA,NA,Latrodectus mactans
 2474416,SPECIES,ACCEPTED,Animalia,"5739284: Porphyrio poliocephalus (Latham, 1801)",Porphyrio porphyrio
 4021920,SPECIES,ACCEPTED,Plantae,NA,Portulaca cypria
 3084700,SPECIES,ACCEPTED,Plantae,3084700: Portulaca grandiflora Hook.,Portulaca grandiflora
@@ -3234,6 +3232,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5367186,SPECIES,ACCEPTED,Plantae,5367186: Potentilla rivalis Nutt. ex Torr. & A.Gray,Potentilla rivalis
 8045533,VARIETY,SYNONYM,Plantae,NA,Potentilla supina
 7925720,SPECIES,ACCEPTED,Plantae,NA,Poterium sanguisorba
+3000384,NA,NA,NA,NA,Pourthiaea beauverdiana
 8356787,SPECIES,ACCEPTED,Plantae,NA,Pourthiaea villosa
 1830823,SPECIES,ACCEPTED,Animalia,NA,Prays citri
 3090783,SPECIES,ACCEPTED,Plantae,3090783: Prenanthes purpurea L.,Prenanthes purpurea
@@ -3282,11 +3281,12 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2888513,SPECIES,ACCEPTED,Plantae,2888513: Pseudofumaria lutea (L.) Borkh. | 5334195: Corydalis lutea (L.) DC.,Pseudofumaria lutea
 3100968,SPECIES,ACCEPTED,Plantae,NA,Pseudognaphalium undulatum
 2769620,SPECIES,ACCEPTED,Plantae,2769622: Muscari azureum Fenzl,Pseudomuscari azureum
-2480649,SPECIES,ACCEPTED,Animalia,NA,Pseudopodospermum hispanicum
+2480649,SPECIES,ACCEPTED,Animalia,NA,Gypaetus barbatus
 2362868,SPECIES,ACCEPTED,Animalia,"2362868: Pseudorasbora parva (Temminck & Schlegel, 1846)",Pseudorasbora parva
 2706209,SPECIES,DOUBTFUL,Plantae,2706209: Pseudosasa japonica (Siebold & Zucc. ex Steud.) Makino,Pseudosasa japonica
 2685796,SPECIES,ACCEPTED,Plantae,2685796: Pseudotsuga menziesii (Mirb.) Franco | 2685825: Pseudotsuga menziesii var. glauca (Beissn.) Franco,Pseudotsuga menziesii
 3042086,SPECIES,ACCEPTED,Plantae,5373604: Arabis turrita L. | 3042086: Pseudoturritis turrita (L.) Al-Shehbaz,Pseudoturritis turrita
+2288859,NA,NA,NA,NA,Psiloteredo megotara
 5229045,SPECIES,ACCEPTED,Animalia,NA,Psittacula alexandri
 5229044,SPECIES,ACCEPTED,Animalia,"5229044: Psittacula cyanocephala (Linnaeus, 1766)",Psittacula cyanocephala
 5229072,SPECIES,ACCEPTED,Animalia,NA,Psittacula derbiana
@@ -3300,7 +3300,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5275415,SPECIES,ACCEPTED,Plantae,5275415: Pteris multifida Poir.,Pteris multifida
 5275398,SPECIES,ACCEPTED,Plantae,NA,Pteris vittata
 8288647,SPECIES,ACCEPTED,Plantae,NA,Pterocarya fraxinifolia
-2705875,NA,NA,NA,NA,Pterocarya rehderiana
 2498054,SPECIES,ACCEPTED,Animalia,NA,Pteronetta hartlaubii
 3646556,SPECIES,ACCEPTED,Plantae,3646556: Pterostyrax hispidus Siebold & Zucc.,Pterostyrax hispidus
 6461590,NA,NA,NA,NA,Ptilohyale littoralis
@@ -3339,13 +3338,14 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1994767,SPECIES,ACCEPTED,Animalia,NA,Pycnoscelus surinamensis
 2988188,SPECIES,ACCEPTED,Plantae,NA,Pyracantha coccinea
 2988224,SPECIES,ACCEPTED,Plantae,NA,Pyracantha fortuneana
+1890776,NA,NA,NA,NA,Pyrausta virginalis
 2494536,NA,NA,NA,NA,Pyrrhula erythaca
 2479804,SPECIES,ACCEPTED,Animalia,NA,Pyrrhura molinae
 2479851,SPECIES,ACCEPTED,Animalia,NA,Pyrrhura perlata
 5363119,SPECIES,ACCEPTED,Plantae,NA,Pyrus calleryana
 7271631,SUBSPECIES,SYNONYM,Plantae,NA,Pyrus communis
 5362573,SPECIES,ACCEPTED,Plantae,NA,Pyrus communis
-2454645,GENUS,ACCEPTED,Animalia,NA,Python NA
+2465369,NA,NA,NA,NA,Python molurus
 2465380,SPECIES,ACCEPTED,Animalia,"2465380: Python regius (Shaw, 1802)",Python regius
 2493987,SPECIES,ACCEPTED,Animalia,NA,Quelea quelea
 2880580,SPECIES,ACCEPTED,Plantae,2880580: Quercus cerris L.,Quercus cerris
@@ -3393,6 +3393,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 1622599,SPECIES,ACCEPTED,Animalia,NA,Rhagoletis cingulata
 1622658,SPECIES,ACCEPTED,Animalia,NA,Rhagoletis completa
 6371424,SPECIES,ACCEPTED,Plantae,NA,Rhamnus alaternus
+2457378,NA,NA,NA,NA,Rhamphiophis
 10786206,SPECIES,ACCEPTED,Plantae,NA,Rhaphiolepis bibas
 3142208,SPECIES,ACCEPTED,Plantae,3142209: Centaurea repens L.,Rhaponticum repens
 2495165,SPECIES,ACCEPTED,Animalia,"2495165: Rhea americana (Linnaeus, 1758)",Rhea americana
@@ -3729,7 +3730,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2228667,NA,NA,NA,NA,Sinelobus stanfordi
 7547256,SPECIES,ACCEPTED,Animalia,NA,Sinelobus vanhaareni
 2432063,NA,NA,NA,NA,Siren intermedia
-2443597,NA,NA,NA,NA,Sistrurus
+2443597,NA,NA,NA,NA,Sistrurus NA
 3046736,SPECIES,ACCEPTED,Plantae,3046736: Sisymbrium altissimum L.,Sisymbrium altissimum
 3046925,SUBSPECIES,ACCEPTED,Plantae,3046925: Sisymbrium austriacum subsp. chrysanthum (Jord.) Rouy & Foucaud,Sisymbrium austriacum
 3046929,SPECIES,ACCEPTED,Plantae,NA,Sisymbrium chrysanthum
@@ -3804,7 +3805,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 6101224,SPECIES,ACCEPTED,Animalia,NA,Spilopelia chinensis
 6101223,SPECIES,ACCEPTED,Animalia,NA,Spilopelia senegalensis
 4486330,SPECIES,ACCEPTED,Animalia,NA,Spilostethus pandurus
-5402627,NA,NA,NA,NA,Iva annua
 3083647,SPECIES,ACCEPTED,Plantae,3083647: Spinacia oleracea L.,Spinacia oleracea
 7341745,SPECIES,ACCEPTED,Animalia,NA,Spinus magellanicus
 5231640,SPECIES,ACCEPTED,Animalia,NA,Spinus tristis
@@ -3831,7 +3831,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5109931,NA,NA,NA,NA,Spodoptera littoralis
 2557730,NA,NA,NA,NA,Sporisorium destruens
 9379326,SPECIES,ACCEPTED,Plantae,NA,Sporobolus aculeatus
-1803163,SPECIES,ACCEPTED,Animalia,NA,Sporobolus advenus
 4152259,SPECIES,ACCEPTED,Plantae,NA,Sporobolus africanus
 9632508,SPECIES,ACCEPTED,Plantae,NA,Sporobolus alopecuroides
 9398259,SPECIES,ACCEPTED,Plantae,NA,Sporobolus anglicus
@@ -3895,6 +3894,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 3151618,SPECIES,ACCEPTED,Plantae,5406425: Aster novae-angliae L. | 3151618: Symphyotrichum novae-angliae (L.) G.L.Nesom,Symphyotrichum novae-angliae
 3151558,SPECIES,ACCEPTED,Plantae,3151558: Symphyotrichum novi-belgii (L.) G.L.Nesom | 5406382: Aster novi-belgii L.,Symphyotrichum novi-belgii
 3151755,SPECIES,ACCEPTED,Plantae,3151755: Symphyotrichum pilosum (Willd.) G.L.Nesom,Symphyotrichum pilosum
+3151666,NA,NA,NA,NA,Symphyotrichum racemosum
 3151811,SPECIES,ACCEPTED,Plantae,NA,Symphyotrichum salignum
 3094253,SPECIES,ACCEPTED,Plantae,3094253: Symphyotrichum subulatum (Michx.) G.L.Nesom | 5406509: Aster squamatus (Spreng.) Hieron.,Symphyotrichum subulatum
 2926066,SPECIES,ACCEPTED,Plantae,2926066: Symphytum asperum Lepech.,Symphytum asperum
@@ -3902,7 +3902,6 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 4067302,SPECIES,ACCEPTED,Plantae,4067302: Symphytum grandiflorum DC.,Symphytum grandiflorum
 4067281,SPECIES,ACCEPTED,Plantae,NA,Symphytum hidcotense
 4067112,SPECIES,ACCEPTED,Plantae,4067112: Symphytum orientale L.,Symphytum orientale
-2202786,NA,NA,NA,NA,Synarmadillo NA
 2204831,SPECIES,ACCEPTED,Animalia,NA,Synidotea laticauda
 2702862,SPECIES,ACCEPTED,Animalia,NA,Synoicus chinensis
 8082581,SPECIES,ACCEPTED,Animalia,NA,Synoicus chinensis
@@ -3953,6 +3952,8 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2288847,SPECIES,ACCEPTED,Animalia,"2288847: Teredo navalis Linnaeus, 1758",Teredo navalis
 2443173,SPECIES,ACCEPTED,Animalia,"6156925: Terrapene carolina major (Agassiz, 1857)",Terrapene carolina
 5190912,NA,NA,NA,NA,Testacella haliotidea
+5189038,NA,NA,NA,NA,Testudo
+2441658,GENUS,ACCEPTED,Animalia,NA,Testudo NA
 2441461,SPECIES,ACCEPTED,Animalia,"2441461: Testudo graeca Linnaeus, 1758",Testudo graeca
 2441454,SPECIES,ACCEPTED,Animalia,"7062174: Testudo hermanni hermanni | 2441454: Testudo hermanni Gmelin, 1789",Testudo hermanni
 5384307,SPECIES,ACCEPTED,Plantae,5384307: Tetragonia tetragonioides (Pallas) Kuntze,Tetragonia tetragonioides
@@ -4069,6 +4070,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5359175,SPECIES,ACCEPTED,Plantae,5359175: Trifolium resupinatum L. | 5359177: Trifolium resupinatum var. majus Boiss.,Trifolium resupinatum
 5359118,NA,NA,NA,NA,Trifolium retusum
 5359249,SPECIES,ACCEPTED,Plantae,5359249: Trifolium rubens L.,Trifolium rubens
+2155557,NA,NA,NA,NA,Trifolium spumosum
 5359194,SPECIES,ACCEPTED,Plantae,5359194: Trifolium squamosum L.,Trifolium squamosum
 5359109,SPECIES,ACCEPTED,Plantae,NA,Trifolium squarrosum
 5359037,SPECIES,ACCEPTED,Plantae,NA,Trifolium stellatum
@@ -4084,6 +4086,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5360415,NA,NA,NA,NA,Trigonella calliceras
 5360451,NA,NA,NA,NA,Trigonella esculenta
 5360475,SPECIES,ACCEPTED,Plantae,5360475: Trigonella foenum-graecum L.,Trigonella foenum-graecum
+5632334,NA,NA,NA,NA,Trigonella hierosolymitana
 5360508,SPECIES,ACCEPTED,Plantae,5360508: Trigonella maritima Delile ex Poir.,Trigonella maritima
 5360402,SPECIES,ACCEPTED,Plantae,5360402: Trigonella procumbens (Besser) Rchb.,Trigonella procumbens
 5360523,NA,NA,NA,NA,Trigonella spinosa
@@ -4139,6 +4142,7 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 2705869,SPECIES,ACCEPTED,Plantae,2705869: Urochloa panicoides P.Beauv.,Urochloa panicoides
 2705828,SPECIES,ACCEPTED,Plantae,NA,Urochloa plantaginea
 2705854,SPECIES,ACCEPTED,Plantae,NA,Urochloa platyphylla
+3084958,NA,NA,NA,NA,Urochloa ramosa
 6100962,SPECIES,ACCEPTED,Animalia,"6100962: Urocissa erythroryncha (Boddaert, 1783)",Urocissa erythroryncha
 2162464,NA,NA,NA,NA,Uroctea durandi
 8264893,NA,NA,NA,NA,Uroctea durandi
@@ -4273,10 +4277,12 @@ taxonKey,rank,taxonomicStatus,kingdom,includes,scientificName
 5679007,SPECIES,ACCEPTED,Plantae,4121365: Festuca ligustica (All.) Bertol.,Vulpia ligustica
 5289590,SPECIES,ACCEPTED,Plantae,5289590: Vulpia myuros (L.) C.C.Gmel.,Vulpia myuros
 7931233,SPECIES,ACCEPTED,Plantae,NA,Waltheria rotundifolia
+8155634,NA,NA,NA,NA,Watersipora subatra
 8011733,SPECIES,ACCEPTED,Plantae,NA,Weigela floribunda
 3856322,SPECIES,ACCEPTED,Animalia,NA,Weigela japonica
 8149049,SPECIES,ACCEPTED,Plantae,NA,Wisteria sinensis
 5330085,SPECIES,ACCEPTED,Plantae,5330085: Wolffia columbiana H.Karst.,Wolffia columbiana
+7716948,NA,NA,NA,NA,Xanthium albinum
 3089140,SPECIES,ACCEPTED,Plantae,3089140: Xanthium ambrosioides Hook. & Arn.,Xanthium ambrosioides
 11794300,SUBSPECIES,ACCEPTED,Plantae,NA,Xanthium orientale
 3089146,SPECIES,ACCEPTED,Plantae,7716948: Xanthium albinum (Widd.) H.Scholz & Sukopp | 3089146: Xanthium orientale L. | 6077752: Xanthium albinum subsp. riparium (Celak.) Widd. & Wagenitz | 6063723: Xanthium saccharatum Wallr.,Xanthium orientale
